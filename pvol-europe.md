@@ -1,4 +1,4 @@
-Documentation about pvol data in Europe:
+Documentation about polar volume (`pvol`) data in Europe:
 
 - Which countries
 - Access issues
