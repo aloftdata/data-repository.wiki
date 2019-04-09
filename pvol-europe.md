@@ -1,4 +1,4 @@
-This document is about the European polar volume (`pvol`) radar data, which are the source data for calculating vertical profiles (`vp`) of biological targets.
+European polar volume (`pvol`) radar data are the source data for calculating vertical profiles (`vp`) of biological targets in Europe.
 
 ## License agreement
 
