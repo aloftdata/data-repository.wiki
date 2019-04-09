@@ -10,7 +10,7 @@ US polar volume (`pvol`) radar data are the source data for calculating vertical
 
 ## Dimensions
 
-### Radars
+### List of radars
 
 ### Temporal scale
 
