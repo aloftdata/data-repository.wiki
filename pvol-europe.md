@@ -6,7 +6,9 @@ FTP server (requires credentials)
 
 ## License
 
-European radar data exchange is coordinated by the [European Operational Program for Exchange of Weather Radar Information (EUMETNET/OPERA)](http://eumetnet.eu/activities/observations-programme/current-activities/opera/). GloBAM has access to these data via the _EIG EUMETNET license agreement for Research use of OPERA data_. This license agreements grants a specific list of people (involved in ENRAM and GloBAM) access to these data from 18 countries "for the purpose of extracting animal migration information for scientific research".
+European radar data exchange is coordinated by the _European Operational Program for Exchange of Weather Radar Information ([EUMETNET/OPERA](http://eumetnet.eu/activities/observations-programme/current-activities/opera/))_. GloBAM has access to these data via the _EIG EUMETNET license agreement for Research use of OPERA data_. This license agreements grants a specific list of people (involved in ENRAM and GloBAM) access to these data from 19 countries under the following conditions (excerpt):
+
+> The OPERA Members Data will be provided for use within the ENRAM Project for the purpose of extracting animal migration information for scientific research. The Grant of this License does not permit use of the OPERA Members Data licensed to be used for commercial purposes or exploitation for profit.
 
 ## List of radars
 
