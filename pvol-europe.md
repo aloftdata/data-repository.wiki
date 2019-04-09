@@ -21,3 +21,7 @@ European radar data exchange is coordinated by the [European Operational Program
 #### Current data (2019+)
 
 `pvol` data for about 90 radars are being processed to `vp` by an operational vol2bird procedure on the BALTRAD server. We currently do not have direct access to the `pvol` data, but to the generated `vp` data, which are transferred to our open [data repository](http://enram.github.io/data-repository/).
+
+#### Historical data (2016-2018)
+
+A historical 2-3 year `pvol` dataset is instrumental to already start some research (e.g. to improve vol2bird). Some research labs (e.g. UvA) have archived `vp` data. The scope of this is being documented in [this spreadsheet](https://docs.google.com/spreadsheets/d/1dulZ4TLjxIjmUek5QP86uJ9DsZqm9d0G6vl6hnA0mw4/edit#gid=520083184).
