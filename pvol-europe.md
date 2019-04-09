@@ -6,3 +6,7 @@ European radar data (`pvol`) exchange is coordinated by the [European Operationa
 
 - [OPERA database as map](http://eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/index.html): a map with the location and details of the radars.
 - [OPERA database as json](http://eumetnet.eu/wp-content/themes/aeron-child/observations-programme/current-activities/opera/database/OPERA_Database/OPERA_RADARS_DB.json): source file for the map. The file is [archived in this repository](https://github.com/enram/dmp/blob/master/data/OPERA_RADARS_DB.json).
+
+## Available pvol data
+
+- This information is being gathered in [this spreadsheet](https://docs.google.com/spreadsheets/d/1dulZ4TLjxIjmUek5QP86uJ9DsZqm9d0G6vl6hnA0mw4/edit?usp=sharing).
