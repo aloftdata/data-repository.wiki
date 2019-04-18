@@ -1,1 +1,1 @@
-Welcome to the GloBAM Data Management Plan. See the menu on the side to navigate this wiki.
+This wiki has been deprecated. The GloBAM Data Management Plan is now available at https://enram.github.io/globam-dmp/
