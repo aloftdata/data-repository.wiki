@@ -1,12 +1,13 @@
 # Germany
 
-- QA by: @baptischmi
+- QA by: Baptiste Schmid
 
 ## General comments
 
-- All heights​
-- 5min time resolution​
-- Holes issue, even without VRAD SD thresholds​
+based on one month vertical bird profiles (September 24 2019 to october 31 2019)
+- Height range: all heights​ from ground to 5000 m asl
+- Time resolution: 5 min, w/o data gaps
+- Holes issue (dens = 0), sometimes even w/o VRAD SD thresholds
 
 ## Radars
 
