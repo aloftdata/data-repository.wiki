@@ -1,4 +1,4 @@
 - [[Home]]
 - Countries:
-  - [[de]] - Germany
-  - [[se]] - Sweden
+  - Germany ([[de]])
+  - Sweden ([[se]])
