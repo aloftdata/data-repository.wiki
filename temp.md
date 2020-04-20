@@ -8,10 +8,10 @@
 
 ## Radars
 
-radar | radar end date | VRADH| DBZH | TH remarks
-:--- | :--- | :--- | :--- | :---
-[radX](#radX) | active | ok | ok | ok
-[radY](#radY) | active |    |    |
+radar | radar end date | VRADH| DBZH | TH | remarks
+:--- | :--- | :--- | :--- | :--- | :---
+[radX](#radX) | active | ok | ok | ok |
+[radY](#radY) | active |    |    |    |
 
 ## Radar comments
 
