@@ -1,6 +1,6 @@
 # Sweden
 
-- QA by: Baptiste
+- QA by: Cecilia Nilsson
 
 ## General comments
 
