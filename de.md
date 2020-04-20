@@ -15,7 +15,7 @@ radar | radar end date
 [deasb](#deasb) | active
 [debln](#debln) | 2014-01-23
 [deboo](#deboo) | active
-[dedrs](#dedrs) | actice
+[dedrs](#dedrs) | active
 [deeis](#deeis) | active
 [deemd](#deemd) | 2018-02-27
 [deess](#deess) | active
