@@ -10,8 +10,8 @@
 
 ## Radars
 
-radar | radar end date
---- | ---
+radar | radar end date | remarks
+:--- | :--- | :---
 [deasb](#deasb) | active
 [debln](#debln) | 2014-01-23
 [deboo](#deboo) | active
