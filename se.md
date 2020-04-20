@@ -15,7 +15,7 @@ sehuv | active | replaces `sehuv`
 sekaa | active | replaces `sekkr`
 sekir | active | (supposedly) replaced by `sekrn`
 sekkr | 2018-08-06 | replaced by `sekaa`
-sekrn | active | (supposedly) replaces `sekir`
+sekrn | inactive | (supposedly) replaces `sekir`
 selek | active | 
 sella | active | replaces `selul`
 selul | 2018-08-19 | replaced by `sella`
