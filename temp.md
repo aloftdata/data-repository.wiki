@@ -10,6 +10,7 @@
 - Large amounts of rain contamination?
 - Ground clutter present?
 - Density seems unreasonably high or low (vid on good night: 100)?
+- Dealiasing required?
 - ...
 
 ## Parameters
