@@ -3,4 +3,4 @@
   - France ([[fr]])
   - Germany ([[de]])
   - Sweden ([[se]])
-  - Template ([[template]])
+  - Template ([[temp]])
