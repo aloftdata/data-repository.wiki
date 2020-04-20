@@ -1,6 +1,6 @@
 # Germany
 
-- QA by: Baptiste Schmid
+- QA by: @baptischmi
 
 ## General comments
 
