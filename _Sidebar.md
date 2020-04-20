@@ -1,3 +1,3 @@
 - [[Home]]
-- Countries
-  - Germany: [[de]]
+- Countries:
+  - [[de]] - Germany
