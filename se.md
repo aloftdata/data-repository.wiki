@@ -4,25 +4,25 @@
 
 radar | radar end date | remark
 --- | --- | ---
-seang |  | 
-searl | In BALTRAD 2012-2019 | (kinda) replaced by sebaa
-sease | In BALTRAD 2012-2017 | replaced by sehem
-seatv | In BALTRAD 2019 | replaces sevil
-sebaa | In BALTRAD 2019 | (kinda) replaces searl
-sehem | In BALTRAD 2017-2019 | replaces sease
-sehud | In BALTRAD 2012-2016 | replaced by sehuv
-sehuv | In BALTRAD 2017-2019 | replaces sehuv
-sekaa | In BALTRAD 2018-2019 | replaces sekkr
-sekir | In BALTRAD 2012-2019 | (supposedly) replaced by sekrn
-sekkr | In BALTRAD 2012-2018 | replaced by sekaa
-sekrn | Not in BALTRAD | supposedly replaces sekir
-selek |  | 
-sella | In BALTRAD 2018-2019 | replaces selul
-selul | In BALTRAD 2012-2018 | replaced by sella
-seoer | In BALTRAD 2017-2019 | replaces seovi
-seosd | In BALTRAD 2016-2019 | replaces seosu
-seosu | In BALTRAD 2012-2016 | replaced by seosd
-seovi | In BALTRAD 2012-2017 | replaced by seoer
-sevar | In BALTRAD 2012-2016 | replaced by sevax
-sevax | In BALTRAD 2016-2019 | replaces sevar
-sevil | In BALTRAD 2012-2019 | replaced by seatv
+seang | active | 
+searl | 2019-05-06 | (kinda) replaced by `sebaa`
+sease | 2017-05-15 | replaced by `sehem`
+seatv | active | replaces `sevil`
+sebaa | active | (kinda) replaces `searl`
+sehem | active | replaces `sease`
+sehud | 2016-11-15 | replaced by `sehuv`
+sehuv | active | replaces `sehuv`
+sekaa | active | replaces `sekkr`
+sekir | active | (supposedly) replaced by `sekrn`
+sekkr | 2018-08-06 | replaced by `sekaa`
+sekrn | active | (supposedly) replaces `sekir`
+selek | active | 
+sella | active | replaces `selul`
+selul | 2018-08-19 | replaced by `sella`
+seoer | active | replaces `seovi`
+seosd | active | replaces `seosu`
+seosu | 2016-10-31 | replaced by `seosd`
+seovi | 2017-08-14 | replaced by `seoer`
+sevar | 2016-11-10 | replaced by `sevax`
+sevax | active | replaces `sevar`
+sevil | 2019-01-29 | replaced by `seatv`
