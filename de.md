@@ -1,4 +1,4 @@
-# Germany Das RADAR
+# Germany
 
 ## Radars
 
