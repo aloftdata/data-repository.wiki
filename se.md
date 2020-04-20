@@ -1,5 +1,7 @@
 # Sweden
 
+- QA by: Baptiste
+
 ## General comments
 
 - Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260).
