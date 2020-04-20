@@ -1,5 +1,13 @@
 # Germany
 
+- QA by: Baptiste
+
+## General comments
+
+- All heights​
+- 5min time resolution​
+- Holes issue, even without VRAD SD thresholds​
+
 ## Radars
 
 radar | radar end date
@@ -29,16 +37,6 @@ radar | radar end date
 [desna](#desna) | 2019-04-04
 [detur](#detur) | active
 [deumd](#deumd) | active
-
-## QA by
-
-Baptiste
-
-## Country comments
-
-- All heights​
-- 5min time resolution​
-- Holes issue, even without VRAD SD thresholds​
 
 ## Radar comments
 
