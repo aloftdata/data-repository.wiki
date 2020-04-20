@@ -35,10 +35,10 @@ VCP | scans | elevations | PRF1 | PRF2 | height_asl_min | height_asl_max | rem
 
 ## Radar overview
 
-radar | radar end date | remarks | representative pvol(s)
-:--- | :--- | :--- | :---
-[radX](#radX) | active | | 
-[radY](#radY) | active | | 
+radar | radar end date | remarks | S or C |representative pvol(s)
+:--- | :--- | :--- | :--- | :---
+[radX](#radX) | active | | |  
+[radY](#radY) | active | | | 
 
 ## Radar details
 
