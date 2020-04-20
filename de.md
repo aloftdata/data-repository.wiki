@@ -2,31 +2,31 @@
 
 ## Radars
 
-radar | status
+radar | radar end date
 --- | ---
 [deasb](#deasb) | active
-[debln](#debln) | stopped 2014
+[debln](#debln) | 2014-01-23
 [deboo](#deboo) | active
 [dedrs](#dedrs) | actice
 [deeis](#deeis) | active
-[deemd](#deemd) | stopped 2018
+[deemd](#deemd) | 2018-02-27
 [deess](#deess) | active
 [defbg](#defbg) | active
 [defld](#defld) | active
-[deflg](#deflg) | stopped 2018
-[deham](#deham) | stopped 2014
-[dehan](#dehan) | stopped 2014
+[deflg](#deflg) | 2018-02-27
+[deham](#deham) | 2014-01-23
+[dehan](#dehan) | 2014-07-29
 [dehnr](#dehnr) | active
 [deisn](#deisn) | active
 [demem](#demem) | active
-[demhp](#demhp) | stopped 2018
-[demuc](#demuc) | stopped 2014
+[demhp](#demhp) | 2018-10-25
+[demuc](#demuc) | 2014-01-22
 [deneu](#deneu) | active
 [denhb](#denhb) | active
 [deoft](#deoft) | active
 [depro](#depro) | active
 [deros](#deros) | active
-[desna](#desna) | stopped 2019
+[desna](#desna) | 2019-04-04
 [detur](#detur) | active
 [deumd](#deumd) | active
 
