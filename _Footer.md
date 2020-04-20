@@ -1,1 +1,1 @@
-**GloBAM data management plan** - Contact [Peter Desmet](mailto:peter.desmet@inbo.be) if you want to make contributions to this wiki.
+**GloBAM radar data quality assessment** - Contact [Peter Desmet](mailto:peter.desmet@inbo.be) if you want to make contributions to this wiki.
