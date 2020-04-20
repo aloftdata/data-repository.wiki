@@ -5,14 +5,13 @@
 ## General comments
 
 - Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260).
-- `searl` (Arlanda) stopped when `sebaa` (Bålsta) started, but they are 20km apart and [should not be seen as a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184).
 
 ## Radars
 
 radar | radar end date | remarks
 :--- | :--- | :---
 [seang](#seang) | active
-[searl](#searl) | 2019-05-06
+[searl](#searl) | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184)
 [sease](#sease) | 2017-05-15 | Replaced by `sehem`
 [seatv](#seatv) | active
 [sebaa](#sebaa) | active
@@ -20,7 +19,7 @@ radar | radar end date | remarks
 [sehud](#sehud) | 2016-11-15 | Replaced by `sehuv`
 [sehuv](#sehuv) | active
 [sekaa](#sekaa) | active
-[sekir](#sekir) | active | Replaced by `sekrn` (supposedly)
+[sekir](#sekir) | active | Will be replaced by `sekrn` at some point
 [sekkr](#sekkr) | 2018-08-06 | Replaced by `sekaa`
 [sekrn](#sekrn) | inactive
 [selek](#selek) | active
