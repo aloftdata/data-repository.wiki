@@ -1,8 +1,11 @@
 # Sweden
 
-## Radar
+## General comments
 
-Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260). `searl` (Arlanda) stopped when `sebaa` (Bålsta) started, but they are 20km apart and [should not be seen as a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184).
+- Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260).
+- `searl` (Arlanda) stopped when `sebaa` (Bålsta) started, but they are 20km apart and [should not be seen as a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184).
+
+## Radars
 
 radar | radar end date | pvol | vp
 :--- | :--- | :--- | :---
