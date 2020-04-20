@@ -1,4 +1,5 @@
 - [[Home]]
 - Countries:
+  - France([[fr]])
   - Germany ([[de]])
   - Sweden ([[se]])
