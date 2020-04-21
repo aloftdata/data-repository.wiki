@@ -6,15 +6,8 @@
 
 ## General comments
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+- Three radar assessed: 'ptfar', 'ptlis', 'ptprt'. 
+- only 'ptprt' provide some quality data, but at irregular time interval and with very low bird density (< 10 birds km2)
 
 ## Parameters
 
