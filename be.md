@@ -33,7 +33,7 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[behel](#behel) | ? | active | Not included in BALTRAD 2019 export
+[behel](#behel) | ? | active | Has no `VRADH`
 [bejab](#bejab) | S | active | 
 [bewid](#bewid) | S | (active) | No longer submitting since 2020-04-03
 [bezav](#bezav) | S | (active) | Does not submit to BALTRAD
@@ -42,4 +42,4 @@ radar | type | radar end date | remarks
 
 ### behel
 
-Has parameters DBZH, TH, not VRADH. Doesn't use dual-PRF, which means that the velocity data is badly aliased, making it useless for vol2bird.
+Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird.
