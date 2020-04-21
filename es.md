@@ -1,4 +1,4 @@
-# Spain (es)
+# Spain
 
 - QA by: Baptiste Schmid
 - QA date: 2020-04-21
