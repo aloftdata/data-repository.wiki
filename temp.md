@@ -37,10 +37,10 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 ## Radar overview
 
-radar | radar end date | S or C | representative pvol(s) | remarks
+radar | type | radar end date | remarks | example timestamp
 :--- | :--- | :--- | :--- | :---
-[radX](#radX) | active | | |  
-[radY](#radY) | active | | | 
+[radX](#radX) | C | active | | 
+[radY](#radY) | S | active | | 
 
 ## Radar details
 
