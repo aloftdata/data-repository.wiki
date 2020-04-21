@@ -29,9 +29,11 @@ ZDR | ? |
 
 ## Volume coverage pattern
 
-VCP | scans | elevations | PRF1 | PRF2 | height_asl_min | height_asl_max | remarks
---- | --- | --- | --- | --- | --- | --- | ---
-1 | 5 | 0.5, ... | 1500 | 2000 | | | 
+The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
+
+| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
+|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
+|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
 
 ## Radar overview
 

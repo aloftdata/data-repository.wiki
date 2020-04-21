@@ -9,6 +9,25 @@ based on one month vertical bird profiles (September 24 2019 to october 31 2019)
 - Time resolution: 5 min, w/o data gaps
 - Holes issue (dens = 0), sometimes even w/o VRAD SD thresholds
 
+## Parameters
+
+## Volume coverage pattern
+
+The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
+
+| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
+|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
+|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           2|         800|        600|     1.4996338|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           3|         800|        600|     2.4993896|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           4|         800|        600|     3.4991455|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           5|         800|        600|     4.4989014|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           6|         800|        600|     5.4986572|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           7|        1200|        800|     7.9980469|         124|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           8|        2410|       2410|    12.0025635|          60|         360|         1000|c("DBZH", "VRADH", "TH") |
+|           9|        2410|       2410|    17.0013428|          60|         360|         1000|c("DBZH", "VRADH", "TH") |
+|          10|        2410|       2410|    24.9993896|          60|         360|         1000|c("DBZH", "VRADH", "TH") |
+
 ## Radars
 
 radar | radar end date | remarks
