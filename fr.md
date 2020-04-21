@@ -58,7 +58,7 @@ radar | type | radar end date | remarks
 [frniz](#frniz) | C | active | 
 [fropo](#fropo) | S | active | 
 [frpla](#frpla) | C | active | 
-[frrem](#frrem) | ? | 2019-03-01 | Only data in 2019 on BALTRAD 
+[frrem](#frrem) | ? | 2019-03-01 | Only 16 days of data on BALTRAD (2019-02-14 to 2019-03-01)
 [frtou](#frtou) | C | active | 
 [frtra](#frtra) | C | active | 
 [frtre](#frtre) | C | active | 
