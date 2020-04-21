@@ -31,9 +31,9 @@ ZDR | ? |
 
 The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
 
-| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
-|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
-|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nrays | where.rscale | params
+---: | ---: | ---: | ---: | ---:| ---: | ---:| :---
+1 | 800 | 600 | 0.4998779 | 180 | 360 | 1000 | DBZH, VRADH, TH
 
 ## Radar overview
 
