@@ -1,19 +1,17 @@
 # Germany
 
 - QA by: Baptiste Schmid
-- QA date: 
+- QA date: 2020-04-21
 - Data tested: 2019-09-24, 2019-10-31 
 
 ## General comments
 
-- Gaps due to sd_vvp_threshold? SOME
-- Gaps not due to sd_vvp_threshold? SOME
-- Large amounts of rain contamination? NO
-- Ground clutter present? Radar specific
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required? unknown
-- Height range: all heights​ from ground to 5000 m asl
-- Time resolution: 5 min, w/o data gaps
+- Bird density unreasonably low (< 30 km2 birds pro night, often even less than 10 birds km2). This contrast with 2018 data from same radars with bird density in autumn up to 200 birds km2.
+- Gaps in bird density due to sd_vvp_threshold, but also from previous filer are common.
+- little rain contamination with sd_vvp_threshold.
+- ground clutter generally not an issue. see possibly 'deasb'
+- All heights included, no cut-off at higher altitude. 
+- 5 min time resolution, w/o data gaps.
 
 ## Parameters
 
