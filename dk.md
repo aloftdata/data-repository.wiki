@@ -64,8 +64,11 @@ DK/VIR and DK/BOR have slightly fewer scans but roughly cover the same elevation
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[dkbor](#dkbor) | C | active |
+[dkrom](#dkrom) | C | active |
+[dksin](#dksin) | C | active |
+[dkste](#dkste) | C | active |
+[dkvir](#dkvir) | C | active | 
 
 ## Radar details
 
