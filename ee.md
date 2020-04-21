@@ -41,8 +41,7 @@ Both radars have the same scanning pattern and only slightly differ in the PRF a
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [eehar](#eehar) | C | active | 
-[eesur](#eehar) | C? | active | 
-[eesyr](#eehar) | C | unknown radar code in BALTRAD | 
+[eesyr](#eesyr) | C | active | submitted to BALTRAD under `eesur`
 
 ## Radar details
 
