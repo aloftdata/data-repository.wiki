@@ -1,21 +1,11 @@
 # Belgium
 
-- QA by: Cecilia Nilsson,
+- QA by: Cecilia Nilsson
 - QA date: 2020-04-21
 
 ## General comments
 
 Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid.
-
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
 
 ## Parameters
 
@@ -23,13 +13,13 @@ Overall bejab looks good while bewid seems to have more issues. Some gaps due to
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1* | 
+TH | 0* | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
 
@@ -43,9 +33,13 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[behel](#behel) | ? | active | Not included in BALTRAD 2019 export
+[bejab](#bejab) | S | active | 
+[bewid](#bewid) | S | (active) | No longer submitting since 2020-04-03
+[bezav](#bezav) | S | (active) | Does not submit to BALTRAD
 
 ## Radar details
 
-### radX
+### behel
+
+Has parameters DBZH, TH, not VRADH. Doesn't use dual-PRF, which means that the velocity data is badly aliased, making it useless for vol2bird.
