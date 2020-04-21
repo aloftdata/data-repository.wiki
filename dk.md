@@ -25,11 +25,39 @@ ZDR | ? |
 
 ## Volume coverage pattern
 
-The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
+The Danish radars seem to have two main VCP's, on the full 5 minutes scans generally look like this (for DK/SIN, with slight variation in elevation angles):
 
-| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
-|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
-|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+### on the full 10 minutes (00:00, 00:10, ...)
+
+| nr|  NI| elangle| nbins| nrays| rscale|params                            |
+|--:|---:|-------:|-----:|-----:|------:|:----------------------------------|
+|  1| 8.3|     0.5|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  2| 8.3|     0.7|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  3| 8.3|     1.0|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  4| 8.3|     1.5|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  5| 8.3|     2.4|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  6| 8.3|     4.8|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  7| 8.3|     8.4|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  8| 8.3|    10.0|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  9| 8.3|    13.0|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+| 10| 8.3|    15.0|   475|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+
+### 5 minutes offset (00:05, 00:15, ...)
+
+| nr|   NI| elangle| nbins| nrays| rscale|params                             |
+|--:|----:|-------:|-----:|-----:|------:|:----------------------------------|
+|  1| 47.2|     0.5|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  2| 47.2|     0.7|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  3| 47.2|     1.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  4| 47.2|     1.5|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  5| 47.2|     2.4|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  6| 47.2|     4.5|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  7| 47.2|     8.5|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  8| 47.2|    10.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+|  9| 47.2|    13.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+| 10| 47.2|    15.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
+
+DK/VIR and DK/BOR have slightly fewer scans but roughly cover the same elevation angle range. DK/VIR also has a 89 degree scan.
 
 ## Radar overview
 
