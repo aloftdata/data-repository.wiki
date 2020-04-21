@@ -40,7 +40,8 @@ radar | radar end date | S or C | representative pvol(s) | remarks
 
 ## Radar details
 
-### radX
+### dkvir
+Messier than other danish radars
 
 #### Images
 
