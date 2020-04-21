@@ -52,9 +52,10 @@ ZDR | 0 |
 
 ## Radar overview
 
-radar | radar end date | S or C | representative pvol(s) | remarks
-:--- | :--- | :--- | :--- | :---
-[radX](#radX) | active | | |  
-[radY](#radY) | active | | | 
+radar | type | radar end date | remarks
+:--- | :--- | :--- | :---
+[nldbl](#nldbl) | C | 2017-03-23 | Radar discontinued
+[nldhl](#nldhl) | C | active | 
+[nlhrw](#nlhrw) | C | active | 
 
 ## Radar details
