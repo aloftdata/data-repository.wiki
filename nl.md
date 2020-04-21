@@ -1,7 +1,7 @@
 # Country
 
-- QA by: Firstname Lastname
-- QA date: yyyy-mm-dd
+- QA by: Bart
+- QA date: 2020-04-21
 
 ## General comments
 
