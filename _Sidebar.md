@@ -1,6 +1,6 @@
 - [[Home]]
 - Countries:
-  - Denmark ([[dk]]))
+  - Denmark ([[dk]])
   - France ([[fr]])
   - Germany ([[de]])
   - Netherlands ([[nl]])
