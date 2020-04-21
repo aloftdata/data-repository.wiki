@@ -1,7 +1,8 @@
 # Germany
 
 - QA by: Baptiste Schmid
-- QA date: 2019-09-24 // 2019-10-31 
+- QA date: 
+- Data tested: 2019-09-24, 2019-10-31 
 
 ## General comments
 
@@ -20,17 +21,15 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
-
-The VCP pattern is similar over all radars except for ASB which has a higher elevation angle for the first scan (0.8). In a few cases there seems to be a slight variation in the number of rays.
 
 | nr| highprf| lowprf|    elangle| nbins| nrays| rscale|params          |
 |--:|-------:|------:|----------:|-----:|-----:|------:|:---------------|
@@ -47,82 +46,32 @@ The VCP pattern is similar over all radars except for ASB which has a higher ele
 
 ## Radars
 
-radar | radar end date | remarks
-:--- | :--- | :---
-[deasb](#deasb) | active
-[debln](#debln) | 2014-01-23
-[deboo](#deboo) | active
-[dedrs](#dedrs) | active
-[deeis](#deeis) | active
-[deemd](#deemd) | 2018-02-27
-[deess](#deess) | active
-[defbg](#defbg) | active
-[defld](#defld) | active
-[deflg](#deflg) | 2018-02-27
-[deham](#deham) | 2014-01-23
-[dehan](#dehan) | 2014-07-29
-[dehnr](#dehnr) | active
-[deisn](#deisn) | active
-[demem](#demem) | active
-[demhp](#demhp) | 2018-10-25
-[demuc](#demuc) | 2014-01-22
-[deneu](#deneu) | active
-[denhb](#denhb) | active
-[deoft](#deoft) | active
-[depro](#depro) | active
-[deros](#deros) | active
-[desna](#desna) | 2019-04-04
-[detur](#detur) | active
-[deumd](#deumd) | active
+radar | type | radar end date | remarks
+:--- | :--- | :--- | :---
+[deasb](#deasb) | C | active | 
+[debln](#debln) | ? | 2014-01-23 | 
+[deboo](#deboo) | C | active | 
+[dedrs](#dedrs) | C | active | 
+[deeis](#deeis) | C | active | 
+[deemd](#deemd) | C | 2018-02-27 | 
+[deess](#deess) | C | active | 
+[defbg](#defbg) | C | active | 
+[defld](#defld) | C | active | 
+[deflg](#deflg) | ? | 2018-02-27 | 
+[deham](#deham) | ? | 2014-01-23 | 
+[dehan](#dehan) | ? | 2014-07-29 | 
+[dehnr](#dehnr) | C | active | 
+[deisn](#deisn) | C | active | 
+[demem](#demem) | C | active | 
+[demhp](#demhp) | ? | 2018-10-25 | 
+[demuc](#demuc) | ? | 2014-01-22 | 
+[deneu](#deneu) | C | active | 
+[denhb](#denhb) | C | active | 
+[deoft](#deoft) | C | active | 
+[depro](#depro) | C | active | 
+[deros](#deros) | C | active | 
+[desna](#desna) | ? | 2019-04-04 | 
+[detur](#detur) | C | active | 
+[deumd](#deumd) | C | active | 
 
 ## Radar details
-
-### deasb
-
-#### Images
-
-<!-- to be copy pasted for bioRad output
-![radX_vradh_vcp1]() screenshot_ppi_VRADH 0.5 degrees
-![radX_dbzh_vcp1]() screenshot ppi DBZH 0.5 degrees
-![radX_vradh_vcp2]() screenshot_ppi_VRADH 0.5 degrees, if PRF different
-![radX_dbzh_vcp2]() screenshot ppi DBZH 0.5 degrees, if PRF different
- -->
-
-#### Comments
-
-- Resolution OK: 5min, all heights​
-- Low bird densities​
-- VRAD SD threshold 2ms OK​
-
-### deboo
-
-#### Images
-
-
-
-#### Comments
-
-- Resolution OK: 5min, all heights​
-- bird densities OK​
-- VRAD SD threshold 2ms creates holes >> oct. 4th 00:00-02:00​
-
-### dedrs
-
-#### Images
-
-
-
-#### Comments
-- Resolution OK: 5min, all heights​
-- bird densities >> holes, also w/o VRAD SD threshold​
-
-### deeis
-
-#### Images
-
-
-
-#### Comments
-
-- Resolution OK: 5min, all heights​
-- bird densities >> holes, also w/o VRAD SD threshold
