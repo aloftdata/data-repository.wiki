@@ -37,8 +37,32 @@ There is a lot of variation in VCP's, here is a quick summary of about 400 (taki
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[frabb](#frabb) | C | active | 
+[fraja](#fraja) | C | active | 
+[frale](#frale) | S | active | 
+[frave](#frave) | C | active | 
+[frbla](#frbla) | C | active | 
+[frbol](#frbol) | S | active | 
+[frbor](#frbor) | C | active | 
+[frbou](#frbou) | C | active | 
+[frcae](#frcae) | C | active | 
+[frche](#frche) | C | active | 
+[frcol](#frcol) | S | active | 
+[frgre](#frgre) | C | active | 
+[frlep](#frlep) | C | active | 
+[frmcl](#frmcl) | C | active | 
+[frmom](#frmom) | C | active | 
+[frmtc](#frmtc) | C | active | 
+[frnan](#frnan) | C | active | 
+[frnim](#frnim) | S | active | 
+[frniz](#frniz) | C | active | 
+[fropo](#fropo) | S | active | 
+[frpla](#frpla) | C | active | 
+[frrem](#frrem) | ? | 2019-03-01 | Only data in 2019 on BALTRAD 
+[frtou](#frtou) | C | active | 
+[frtra](#frtra) | C | active | 
+[frtre](#frtre) | C | active | 
+[frtro](#frtro) | C | active | 
 
 ## Radar details
 
