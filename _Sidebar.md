@@ -2,6 +2,7 @@
 - Countries:
   - Denmark ([[dk]])
   - Estonia ([[ee]])
+  - Finland ([[fi]])
   - France ([[fr]])
   - Germany ([[de]])
   - Netherlands ([[nl]])
