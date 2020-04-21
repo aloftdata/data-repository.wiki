@@ -5,16 +5,13 @@
 - Data tested: 2019-09-24, 2019-10-31
 
 ## General comments
+- limited height range from ground level to 800 m a.g.l.
+- low bird density (often below 10 bird km2)
+- some radar ('essan', 'essse') had no nocturnal migration visible.
+- sd_vvp_threshold at 2 m/s creates gaps.
+- little information on rain contamination.
+- ground clutter do not seem to be an issue.
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
 
 ## Parameters
 
