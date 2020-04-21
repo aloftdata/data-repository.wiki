@@ -31,8 +31,6 @@ ZDR | ? |
 
 ## Volume coverage pattern
 
-The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
-
 scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nrays | where.rscale | params
 ---: | ---: | ---: | ---: | ---:| ---: | ---:| :---
 <!-- Remove these tags to make the content between it appear
@@ -50,25 +48,3 @@ radar | type | radar end date | remarks
 
 ### radX
 
-#### Images
-
-<!-- to be copy pasted for bioRad output
-![radX_vradh_vcp1]() screenshot_ppi_VRADH 0.5 degrees
-![radX_dbzh_vcp1]() screenshot ppi DBZH 0.5 degrees
-![radX_vradh_vcp2]() screenshot_ppi_VRADH 0.5 degrees, if PRF different
-![radX_dbzh_vcp2]() screenshot ppi DBZH 0.5 degrees, if PRF different
- -->
-
-#### Comments
-
-- ...
-
-### radY
-
-#### Images
-
-<!-- To be copy pasted from bioRad output -->
-
-#### Comments
-
-- ...
