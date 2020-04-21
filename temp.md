@@ -5,7 +5,7 @@
 
 ## General comments
 
-<!-- Remove the <!-- --> tags to make the content between it appear
+<!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
 - Gaps not due to sd_vvp_threshold?
 - Large amounts of rain contamination?
@@ -35,7 +35,7 @@ The VCP pattern is similair over all radars except for ASB which has a higher el
 
 scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nrays | where.rscale | params
 ---: | ---: | ---: | ---: | ---:| ---: | ---:| :---
-<!-- Remove the <!-- --> tags to make the content between it appear
+<!-- Remove these tags to make the content between it appear
 1 | 800 | 600 | 0.4998779 | 180 | 360 | 1000 | DBZH, VRADH, TH
 -->
 
