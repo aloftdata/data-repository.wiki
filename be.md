@@ -35,7 +35,7 @@ radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [behel](#behel) | ? | active | Has no `VRADH`
 [bejab](#bejab) | S | active | 
-[bewid](#bewid) | S | (active) | No longer submitting since 2020-04-03
+[bewid](#bewid) | S | (active) | No longer submitting to BALTRAD since 2020-04-03
 [bezav](#bezav) | S | (active) | Does not submit to BALTRAD
 
 ## Radar details
