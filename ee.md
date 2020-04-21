@@ -23,11 +23,17 @@ ZDR | ? |
 
 ## Volume coverage pattern
 
-The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
+Both radars have the same scanning pattern and only slightly differ in the PRF and NI. This is the `EE/HAR` VCP:
 
-| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
-|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
-|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
+| nr|     NI| highprf| lowprf| elangle| nbins| nrays| rscale|params          |
+|--:|------:|-------:|------:|-------:|-----:|-----:|------:|:---------------|
+|  1| 6.6625|     500|    500|     0.5|   830|   360|    300|DBZH, VRADH, TH |
+|  2| 6.6625|     500|    500|     1.5|   830|   360|    300|DBZH, VRADH, TH |
+|  3| 6.6625|     500|    500|     3.0|   830|   360|    300|DBZH, VRADH, TH |
+|  4| 6.6625|     500|    500|     5.0|   762|   360|    300|DBZH, VRADH, TH |
+|  5| 6.6625|     500|    500|     7.0|   544|   360|    300|DBZH, VRADH, TH |
+|  6| 6.6625|     500|    500|     9.0|   423|   360|    300|DBZH, VRADH, TH |
+|  7| 6.6625|     500|    500|    11.0|   346|   360|    300|DBZH, VRADH, TH |
 
 ## Radar overview
 
