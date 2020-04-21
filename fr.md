@@ -28,12 +28,10 @@ PHIDP | ? |
 ZDR | ? | 
 
 ## Volume coverage pattern
+## Volume coverage pattern
 
-The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
+There is a lot of variation in VCP's, here is a quick summary of about 400 (taking the first 3 for 6 different days per radar). There are 1 to 6 different VCP's per radar with the majority having 3. The NI values are always high between 58 and 62. There are always 267 bins, 360 rays and the range scale is 960 m.  There are 2 different combinations of low, mid and high prf values (when accounting for minor variations). Most polar volumes have 5 or 6 scans (7% has fewer scans), in 97% of the polar volumes the lowest scan is below or equal to 1 degree. In 80% of the cases the highest scan is equal or above 5 degrees. There might be more consistent patterns between radars but this gives a general overview.
 
-| scan.number| how.highprf| how.lowprf| where.elangle| where.nbins| where.nrays| where.rscale|params                   |
-|-----------:|-----------:|----------:|-------------:|-----------:|-----------:|------------:|:------------------------|
-|           1|         800|        600|     0.4998779|         180|         360|         1000|c("DBZH", "VRADH", "TH") |
 
 ## Radar overview
 
