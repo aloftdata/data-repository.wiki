@@ -1,6 +1,6 @@
 # Estonia
 
-- QA by: Cecilia Nilsson
+- QA by: Cecilia Nilsson, 
 - QA date: 2020-04-21
 
 ## General comments
