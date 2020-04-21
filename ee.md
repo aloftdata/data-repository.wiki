@@ -40,8 +40,9 @@ Both radars have the same scanning pattern and only slightly differ in the PRF a
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[eehar](#eehar) | C | active | 
+[eesur](#eehar) | C? | active | 
+[eesyr](#eehar) | C | unknown radar code in BALTRAD | 
 
 ## Radar details
 
