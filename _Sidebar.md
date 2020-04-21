@@ -7,5 +7,6 @@
   - France ([[fr]])
   - Germany ([[de]])
   - Netherlands ([[nl]])
+  - Spain ([[es]])
   - Sweden ([[se]])
   - Template ([[temp]])
