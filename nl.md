@@ -1,10 +1,11 @@
 # Country
 
-- QA by: Bart
+- QA by: Bart Kranstauber
 - QA date: 2020-04-21
 
 ## General comments
 
+<!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
 - Gaps not due to sd_vvp_threshold?
 - Large amounts of rain contamination?
@@ -12,6 +13,7 @@
 - Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
 - Dealiasing required?
 - ...
+-->
 
 ## Parameters
 
@@ -19,17 +21,15 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
-
-The VCP pattern is similair over all radars except for ASB which has a higher elevation angle for the first scan.
 
 | nr|        NI| highprf| lowprf| elangle| nbins| nrays| rscale|params            |
 |--:|---------:|-------:|------:|-------:|-----:|-----:|------:|:-----------------|
@@ -58,28 +58,3 @@ radar | radar end date | S or C | representative pvol(s) | remarks
 [radY](#radY) | active | | | 
 
 ## Radar details
-
-### radX
-
-#### Images
-
-<!-- to be copy pasted for bioRad output
-![radX_vradh_vcp1]() screenshot_ppi_VRADH 0.5 degrees
-![radX_dbzh_vcp1]() screenshot ppi DBZH 0.5 degrees
-![radX_vradh_vcp2]() screenshot_ppi_VRADH 0.5 degrees, if PRF different
-![radX_dbzh_vcp2]() screenshot ppi DBZH 0.5 degrees, if PRF different
- -->
-
-#### Comments
-
-- ...
-
-### radY
-
-#### Images
-
-<!-- To be copy pasted from bioRad output -->
-
-#### Comments
-
-- ...
