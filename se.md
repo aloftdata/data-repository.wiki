@@ -22,13 +22,13 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1* | Except for `sekir`
+CCORH | 0 | 
+RHOHV | 0* | 
+PHIDP | 0* | 
+ZDR | 0* | 
 
 ## Volume coverage pattern
 
@@ -66,4 +66,12 @@ radar | type | radar end date | remarks
 [sevil](#sevil) | C | 2019-01-29 | Replaced by `seatv`
 
 ## Radar details
+
+### sebaa
+
+Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP
+
+### sekir
+
+Does not have parameter TH
 
