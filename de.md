@@ -1,15 +1,32 @@
 # Germany
 
 - QA by: Baptiste Schmid
+- QA date: 2019-09-24 // 2019-10-31 
 
 ## General comments
 
-based on one month vertical bird profiles (September 24 2019 to october 31 2019)
+- Gaps due to sd_vvp_threshold? SOME
+- Gaps not due to sd_vvp_threshold? SOME
+- Large amounts of rain contamination? NO
+- Ground clutter present? Radar specific
+- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
+- Dealiasing required? unknown
 - Height range: all heights​ from ground to 5000 m asl
 - Time resolution: 5 min, w/o data gaps
-- Holes issue (dens = 0), sometimes even w/o VRAD SD thresholds
 
 ## Parameters
+
+0: not available, 1: available, 2: poor quality, 3: good quality
+
+param | quality | remarks
+--- | --- | ---
+VRADH | ? | 
+DBZH | ? | 
+TH | ? | 
+CCORH | ? | 
+RHOHV | ? | 
+PHIDP | ? | 
+ZDR | ? | 
 
 ## Volume coverage pattern
 
@@ -58,9 +75,20 @@ radar | radar end date | remarks
 [detur](#detur) | active
 [deumd](#deumd) | active
 
-## Radar comments
+## Radar details
 
 ### deasb
+
+#### Images
+
+<!-- to be copy pasted for bioRad output
+![radX_vradh_vcp1]() screenshot_ppi_VRADH 0.5 degrees
+![radX_dbzh_vcp1]() screenshot ppi DBZH 0.5 degrees
+![radX_vradh_vcp2]() screenshot_ppi_VRADH 0.5 degrees, if PRF different
+![radX_dbzh_vcp2]() screenshot ppi DBZH 0.5 degrees, if PRF different
+ -->
+
+#### Comments
 
 - Resolution OK: 5min, all heights​
 - Low bird densities​
@@ -68,16 +96,33 @@ radar | radar end date | remarks
 
 ### deboo
 
+#### Images
+
+
+
+#### Comments
+
 - Resolution OK: 5min, all heights​
 - bird densities OK​
 - VRAD SD threshold 2ms creates holes >> oct. 4th 00:00-02:00​
 
 ### dedrs
 
+#### Images
+
+
+
+#### Comments
 - Resolution OK: 5min, all heights​
 - bird densities >> holes, also w/o VRAD SD threshold​
 
 ### deeis
+
+#### Images
+
+
+
+#### Comments
 
 - Resolution OK: 5min, all heights​
 - bird densities >> holes, also w/o VRAD SD threshold
