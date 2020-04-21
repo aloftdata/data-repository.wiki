@@ -1,11 +1,12 @@
 # Estonia
 
-- QA by: Cecilia Nilsson, 
+- QA by: Cecilia Nilsson
 - QA date: 2020-04-21
 
 ## General comments
 
-Rain contamination, but setting sd_vvp to higher than 2 also excludes all migration. Overall patter, excluding rain, looks ok. Somewhat low densities. 
+- Rain contamination, but setting sd_vvp to higher than 2 also excludes all migration.
+- Overall pattern, excluding rain, looks ok. Somewhat low densities. 
 
 ## Parameters
 
@@ -37,34 +38,10 @@ Both radars have the same scanning pattern and only slightly differ in the PRF a
 
 ## Radar overview
 
-radar | radar end date | S or C | representative pvol(s) | remarks
-:--- | :--- | :--- | :--- | :---
-[radX](#radX) | active | | |  
-[radY](#radY) | active | | | 
+radar | type | radar end date | remarks
+:--- | :--- | :--- | :---
+[radX](#radX) | C | active | 
+[radY](#radY) | S | active | 
 
 ## Radar details
 
-### radX
-
-#### Images
-
-<!-- to be copy pasted for bioRad output
-![radX_vradh_vcp1]() screenshot_ppi_VRADH 0.5 degrees
-![radX_dbzh_vcp1]() screenshot ppi DBZH 0.5 degrees
-![radX_vradh_vcp2]() screenshot_ppi_VRADH 0.5 degrees, if PRF different
-![radX_dbzh_vcp2]() screenshot ppi DBZH 0.5 degrees, if PRF different
- -->
-
-#### Comments
-
-- ...
-
-### radY
-
-#### Images
-
-<!-- To be copy pasted from bioRad output -->
-
-#### Comments
-
-- ...
