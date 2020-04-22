@@ -71,11 +71,38 @@ radar | type | radar end date | remarks
 
 Height cut off at approx 1500m.
 
+### seatv
+
+Height cut off at approx 1500m.
+
 ### sebaa
 
-Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP
+Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP. No height cut off.
+
+### sehem
+
+Height cut off at approximately 1500m. 
+
+### sehuv
+
+Height cut off at approximately 1800m. 
+
+### sekaa
+
+Height cut off at approximately 1800m. 
 
 ### sekir
 
-Does not have parameter TH
+Does not have parameter TH. No height cut off, but very low densities. Site is the far north, lat 67.7.
 
+### selek
+
+Height cut off at approximately 1800m.
+
+### sella
+
+Height cut off at approximately 1500m.
+
+### seoer
+
+Height cut off at approximately 1800m.
