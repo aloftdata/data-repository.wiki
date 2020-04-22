@@ -4,7 +4,7 @@
 - QA date: 2020-04-21
 
 ## General comments
-Clean VP with reliable bird density. No rain contamination using the 2m/s sd_vpp_threshold.
+Clean VP with reliable bird density. No rain contamination using the 2m/s sd_vpp_threshold. Clutter map may increase the data quality in lowest height bin.
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
