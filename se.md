@@ -1,12 +1,12 @@
 # Sweden
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet)
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
 - Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
 - Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260). /PD20
-- Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level).
+- Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level). /CN19
 
 ## Parameters
 
@@ -35,7 +35,7 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [seang](#seang) | C | active | 
-[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184) /PD20
+[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184). /PD20
 [sease](#sease) | C | 2017-05-15 | Replaced by `sehem` /PD20
 [seatv](#seatv) | C | active | 
 [sebaa](#sebaa) | C | active | 
@@ -43,7 +43,7 @@ radar | type | radar end date | remarks
 [sehud](#sehud) | C | 2016-11-15 | Replaced by `sehuv` /PD20
 [sehuv](#sehuv) | C | active | 
 [sekaa](#sekaa) | C | active | 
-[sekir](#sekir) | C | active | Will be replaced by `sekrn` at some point /PD20
+[sekir](#sekir) | C | active | Will be replaced by `sekrn` at some point. /PD20
 [sekkr](#sekkr) | C | 2018-08-06 | Replaced by `sekaa` /PD20
 [sekrn](#sekrn) | C | inactive | 
 [selek](#selek) | C | active | 
