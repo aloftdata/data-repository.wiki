@@ -5,6 +5,7 @@
 - Data tested: 2019-09-24, 2019-10-31
 
 ## General comments
+- Limited height range from 200 or 400 m a.g.l (all radar, but 'plleg'), to max 1000 m agl ('plleg'). For 'plleg', holes occur due to sd_vpp_threshold, and possibly for other reasons too. Bird density from 'plleg' is low.
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
