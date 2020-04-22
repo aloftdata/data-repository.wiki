@@ -1,11 +1,10 @@
 # Belgium
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709), [Peter Desmet](https://github.com/peterdesmet) 
-- QA date: 2020-04-21
+QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
 
 ## General comments
 
-Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination. /[CN](https://github.com/CeciliaNilsson709)
+Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination. /CN19
 
 ## Parameters
 
@@ -35,19 +34,19 @@ radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [behel](#behel) | ? | active | Has no `VRADH`
 [bejab](#bejab) | S | active | 
-[bewid](#bewid) | S | (active) | No longer submitting to BALTRAD since 2020-04-03
-[bezav](#bezav) | S | (active) | Does not submit to BALTRAD
+[bewid](#bewid) | S | (active) | No longer submitting to BALTRAD since 2020-04-03 /PD20
+[bezav](#bezav) | S | (active) | Does not submit to BALTRAD /PD20
 
 ## Radar details
 
 ### behel
 
-Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird. /[PD](https://github.com/peterdesmet) 
+Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird. /PD19
 
 ### bejab
 
-Some gaps due to sd_vvp threshold. /[CN](https://github.com/CeciliaNilsson709)
+Some gaps due to sd_vvp threshold. /CN19
 
 ### bewid
 
-Ground clutter and overall somewhat messy. /[CN](https://github.com/CeciliaNilsson709)
+Ground clutter and overall somewhat messy. /CN19
