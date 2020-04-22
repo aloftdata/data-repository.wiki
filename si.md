@@ -1,21 +1,11 @@
 # Slovenia
 
-- QA by: Firstname Lastname
-- QA date: yyyy-mm-dd
+- QA by: [Firstname Lastname]() (FL)
+- Data tested: BALTRAD `yyyy-mm-dd` /FL19
 
 ## General comments
 
-Siliz has strange pattern with volume density but not VID. Sipaz has many holes due to the sd_vvp threshold.
-
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+`siliz` has strange pattern with volume density but not VID. `sipaz` has many holes due to the `sd_vvp threshold`.
 
 ## Parameters
 
@@ -23,13 +13,13 @@ Siliz has strange pattern with volume density but not VID. Sipaz has many holes 
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
 
@@ -43,8 +33,8 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[silis](#silis) | C | active | 
+[sipas](#sipas) | C | active | 
 
 ## Radar details
 
@@ -54,4 +44,4 @@ Strange pattern with volume density but not VID.
 
 ### sipaz
 
-Many holes due to the sd_vvp threshold.
+Many holes due to the `sd_vvp threshold`.
