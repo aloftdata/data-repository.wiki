@@ -1,7 +1,7 @@
 # Belgium
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data tested:  
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
