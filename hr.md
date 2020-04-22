@@ -1,11 +1,12 @@
 # Croatia
 
-- QA by: Baptiste Schmid
+- QA by: [Baptiste Schmid] (https://github.com/baptischmi) (BS)
 - QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31
+- Data tested: 2019-09-24, 2019-10-31 /BS19
+
 
 ## General comments
-VP are empty of data: no bird density, not clutter.
+VP are empty of data: no bird density, not clutter. /BS19
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
