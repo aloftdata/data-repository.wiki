@@ -5,7 +5,7 @@
 
 ## General comments
 
-Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid.
+Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination.
 
 ## Parameters
 
@@ -43,3 +43,11 @@ radar | type | radar end date | remarks
 ### behel
 
 Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird.
+
+### bejab
+
+Some gaps due to sd_vvp threshold.
+
+### bewid
+
+Ground clutter and overall somewhat messy.
