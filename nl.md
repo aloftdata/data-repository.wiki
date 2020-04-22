@@ -1,20 +1,10 @@
 # Country
-- QA by: Bart Kranstauber & [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31 /BS19
+- QA by: [Bart Kranstauber](https://github.com/bart1) & [Baptiste Schmid](https://github.com/baptischmi) (BS)
+- Data tested: BALTRAD 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
-Clean VP with reliable bird density. No rain contamination using the 2m/s sd_vpp_threshold. Clutter map may increase the data quality in lowest height bin. /BS19
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+Clean VP with reliable bird density. No rain contamination using the 2m/s `sd_vpp_threshold`. Clutter map may increase the data quality in lowest height bin. /BS19
 
 ## Parameters
 
