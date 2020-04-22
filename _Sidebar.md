@@ -8,6 +8,7 @@
   - France ([[fr]])
   - Germany ([[de]])
   - Netherlands ([[nl]])
+  - Poland ([[pl]])
   - Portugal ([[pt]])
   - Spain ([[es]])
   - Sweden ([[se]])
