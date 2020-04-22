@@ -54,5 +54,3 @@ radar | type | radar end date | remarks
 [eszar](#eszar) | C | active | 
 
 ## Radar details
-
-### radX
