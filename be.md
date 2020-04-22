@@ -12,8 +12,8 @@ Overall bejab looks good while bewid seems to have more issues. Some gaps due to
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
-DBZH | 1* | 
+VRADH | 1* | 
+DBZH | 1 | 
 TH | 0* | 
 CCORH | 0 | 
 RHOHV | 0 | 
@@ -34,14 +34,15 @@ radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [behel](#behel) | ? | active | Has no `VRADH`
 [bejab](#bejab) | S | active | 
-[bewid](#bewid) | S | (active) | No longer submitting to BALTRAD since 2020-04-03 /PD20
+[bewid](#bewid) | S | (active) | 
 [bezav](#bezav) | S | (active) | Does not submit to BALTRAD /PD20
 
 ## Radar details
 
 ### behel
 
-Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird. /PD19
+- Managed by VMM, not KMI /PD20
+- Has DBHZ and TH, but not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export), because it is [unreliable](https://github.com/enram/globam-dmp/issues/44) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
 
 ### bejab
 
@@ -49,4 +50,10 @@ Some gaps due to sd_vvp threshold. /CN19
 
 ### bewid
 
-Ground clutter and overall somewhat messy. /CN19
+- Ground clutter and overall somewhat messy. /CN19
+- Has hardware problems since 2020-04-03 and decided to stop submitting to third parties (including BALTRAD) until fixed. Should be automatically submit again at later point. /PD20
+
+### bezav
+
+- Managed by Skeyes, not KMI and **end-of-life** (replacement expected in coming years). /PD20
+- Has strong filtering _at radar processor level_ and therefore not useful for quantitative studies. /PD20
