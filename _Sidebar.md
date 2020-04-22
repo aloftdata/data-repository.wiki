@@ -1,6 +1,7 @@
 - [[Home]]
 - Countries:
   - Belgium ([[be]])
+  - Czech Republic ([[cz]])
   - Denmark ([[dk]])
   - Estonia ([[ee]])
   - Finland ([[fi]])
