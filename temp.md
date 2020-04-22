@@ -1,7 +1,7 @@
 # Country
 
-- QA by: Firstname Lastname
-- QA date: yyyy-mm-dd
+- QA by: [Firstname Lastname]() (FI)
+- Data tested: BALTRAD yyyy-mm-dd /FI19
 
 ## General comments
 
