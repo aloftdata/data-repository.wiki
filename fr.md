@@ -6,7 +6,7 @@
 
 
 ## General comments
-Scanning pattern induce unreliable height distribution between scans. Height range is limited for many radar.
+Scanning patterns induce unreliable height distribution between scans. Height range is limited for many radar.
 Bird density very low. Few gaps due to sd_vpp_threshold, even less for other reasons.
 
 <!-- Remove these tags to make the content between it appear
