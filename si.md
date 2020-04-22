@@ -1,7 +1,7 @@
 # Slovenia
 
-- QA by: [Firstname Lastname]() (FL)
-- Data tested: BALTRAD `yyyy-mm-dd` /FL19
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
