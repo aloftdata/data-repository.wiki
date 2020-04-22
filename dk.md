@@ -1,7 +1,7 @@
 # Denmark
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709)
-- QA date: 2020-04-21
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
