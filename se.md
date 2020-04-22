@@ -1,23 +1,12 @@
 # Sweden
 
-- QA by: Cecilia Nilsson
-- QA date: 2019-04-22
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet)
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
-- Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260).
-
+- Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260). /PD20
 - Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level).
-
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
 
 ## Parameters
 
@@ -27,7 +16,7 @@ param | quality | remarks
 --- | --- | ---
 VRADH | 1 | 
 DBZH | 1 | 
-TH | 1* | Except for `sekir`
+TH | 1* | Except for `sekir` /PD20
 CCORH | 0 | 
 RHOHV | 0* | 
 PHIDP | 0* | 
@@ -46,74 +35,76 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [seang](#seang) | C | active | 
-[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184)
-[sease](#sease) | C | 2017-05-15 | Replaced by `sehem`
+[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184) /PD20
+[sease](#sease) | C | 2017-05-15 | Replaced by `sehem` /PD20
 [seatv](#seatv) | C | active | 
 [sebaa](#sebaa) | C | active | 
 [sehem](#sehem) | C | active | 
-[sehud](#sehud) | C | 2016-11-15 | Replaced by `sehuv`
+[sehud](#sehud) | C | 2016-11-15 | Replaced by `sehuv` /PD20
 [sehuv](#sehuv) | C | active | 
 [sekaa](#sekaa) | C | active | 
-[sekir](#sekir) | C | active | Will be replaced by `sekrn` at some point
-[sekkr](#sekkr) | C | 2018-08-06 | Replaced by `sekaa`
+[sekir](#sekir) | C | active | Will be replaced by `sekrn` at some point /PD20
+[sekkr](#sekkr) | C | 2018-08-06 | Replaced by `sekaa` /PD20
 [sekrn](#sekrn) | C | inactive | 
 [selek](#selek) | C | active | 
 [sella](#sella) | C | active | 
-[selul](#selul) | C | 2018-08-19 | Replaced by `sella`
+[selul](#selul) | C | 2018-08-19 | Replaced by `sella` /PD20
 [seoer](#seoer) | C | active | 
 [seosd](#seosd) | C | active | 
-[seosu](#seosu) | C | 2016-10-31 | Replaced by `seosd`
-[seovi](#seovi) | C | 2017-08-14 | Replaced by `seoer`
-[sevar](#sevar) | C | 2016-11-10 | Replaced by `sevax`
+[seosu](#seosu) | C | 2016-10-31 | Replaced by `seosd` /PD20
+[seovi](#seovi) | C | 2017-08-14 | Replaced by `seoer` /PD20
+[sevar](#sevar) | C | 2016-11-10 | Replaced by `sevax` /PD20
 [sevax](#sevax) | C | active
-[sevil](#sevil) | C | 2019-01-29 | Replaced by `seatv`
+[sevil](#sevil) | C | 2019-01-29 | Replaced by `seatv` /PD20
 
 ## Radar details
 
 ### seang
 
-Height cut off at approx 1500m.
+Height cut off at approx 1500m. /CN19
 
 ### seatv
 
-Height cut off at approx 1500m.
+Height cut off at approx 1500m. /CN19
 
 ### sebaa
 
-Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP. No height cut off.
+- Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP. /PD20
+- No height cut off. /CN19
 
 ### sehem
 
-Height cut off at approximately 1500m. 
+Height cut off at approximately 1500m. /CN19
 
 ### sehuv
 
-Height cut off at approximately 1800m. 
+Height cut off at approximately 1800m. /CN19
 
 ### sekaa
 
-Height cut off at approximately 1800m. 
+Height cut off at approximately 1800m. /CN19
 
 ### sekir
 
-Does not have parameter TH. No height cut off, but very low densities. Site is the far north, lat 67.7.
+- Does not have parameter TH. /PD20
+- No height cut off, but very low densities. Site is the far north, lat 67.7. /CN19
 
 ### selek
 
-Height cut off at approximately 1800m.
+Height cut off at approximately 1800m. /CN19
 
 ### sella
 
-Height cut off at approximately 1500m.
+Height cut off at approximately 1500m. /CN19
 
 ### seoer
 
-Height cut off at approximately 1800m.
+Height cut off at approximately 1800m. /CN19
 
 ### seosd
 
-Height cut off at approximately 1800m.
+Height cut off at approximately 1800m. /CN19
 
 ### seven
 
-Height cut off at approximately 1800m. Some ground clutter, a bit overall messy.
+Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. /CN19
