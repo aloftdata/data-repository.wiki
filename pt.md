@@ -1,13 +1,12 @@
 # Portugal
 
-- QA by: Baptiste Schmid
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
 - QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31
+- Data tested: 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
 
-- Three radar assessed: 'ptfar', 'ptlis', 'ptprt'. 
-- only 'ptprt' provide some quality data, but at irregular time interval and with very low bird density (< 10 birds km2)
+From the three radar assessed ('ptfar', 'ptlis', 'ptprt'), only 'ptprt' provide some quality data, but at irregular time interval, and with very low bird density (< 10 birds km2) /BS19
 
 ## Parameters
 
