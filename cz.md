@@ -5,6 +5,7 @@
 - Data tested: 2019-09-24, 2019-10-31
 
 ## General comments
+VPs show very low bird density, but seems otherwise to deliver good quality data.
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
