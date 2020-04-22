@@ -1,21 +1,11 @@
 # Czech Republic
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
 - Data tested: 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
-VPs show very low bird density, but seems otherwise to deliver good quality data. /BS19
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+VPs show very low bird density, but seems otherwise to deliver good quality data. /BS19
 
 ## Parameters
 
@@ -23,13 +13,13 @@ VPs show very low bird density, but seems otherwise to deliver good quality data
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
 
@@ -43,9 +33,7 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[czbrd](#czbrd) | C | active | 
+[czska](#czska) | C | active | 
 
 ## Radar details
-
-### radX
