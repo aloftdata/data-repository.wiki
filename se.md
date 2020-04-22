@@ -6,6 +6,9 @@
 ## General comments
 
 - Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260).
+
+- Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level).
+
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
 - Gaps not due to sd_vvp_threshold?
