@@ -1,9 +1,10 @@
 # Country
 
-- QA by: Bart Kranstauber
+- QA by: Bart Kranstauber & Baptiste Schmid
 - QA date: 2020-04-21
 
 ## General comments
+Clean VP with reliable bird density. No rain contamination using the 2m/s sd_vpp_threshold.
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
