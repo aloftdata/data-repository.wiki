@@ -35,13 +35,13 @@ radar | type | radar end date | remarks
 [behel](#behel) | ? | active | Has no `VRADH`
 [bejab](#bejab) | S | active | 
 [bewid](#bewid) | S | (active) | 
-[bezav](#bezav) | S | (active) | Does not submit to BALTRAD /PD20
+[bezav](#bezav) | S | (active) | Not in BALTRAD
 
 ## Radar details
 
 ### behel
 
-- Managed by VMM, not KMI /PD20
+- Managed by VMM, not KMI. /PD20
 - Has DBHZ and TH, but does not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export) because that parameter is [unreliable](https://github.com/enram/globam-dmp/issues/44) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
 
 ### bejab
@@ -55,6 +55,6 @@ Some gaps due to sd_vvp threshold. /CN19
 
 ### bezav
 
-- Managed by Skeyes, not KMI /PD20
+- Managed by Skeyes, not KMI. /PD20
 - Radar is **end-of-life**, with replacement expected in coming years. /PD20
 - Has strong filtering _at radar processor level_ and therefore not useful for quantitative studies. /PD20
