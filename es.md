@@ -1,16 +1,15 @@
 # Spain
 
-- QA by: Baptiste Schmid
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
 - QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31
+- Data tested: 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
-- limited height range from ground level to 800 m a.g.l.
-- low bird density (often below 10 bird km2)
-- some radar ('essan', 'essse') had no nocturnal migration visible.
-- sd_vvp_threshold at 2 m/s creates gaps.
-- little information on rain contamination.
-- ground clutter do not seem to be an issue.
+- limited height range from ground level to 800 m a.g.l. /BS19
+- low bird density (often below 10 bird km2), and some radars ('essan', 'essse') had no nocturnal migration visible. /BS19
+- sd_vvp_threshold at 2 m/s creates gaps. /BS19
+- little information on rain contamination. /BS19
+- ground clutter do not seem to be an issue. /BS19
 
 
 ## Parameters
