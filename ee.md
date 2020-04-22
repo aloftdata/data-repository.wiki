@@ -1,6 +1,6 @@
 # Estonia
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet)
 - Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
@@ -41,6 +41,6 @@ Both radars have the same scanning pattern and only slightly differ in the PRF a
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [eehar](#eehar) | C | active | 
-[eesyr](#eesyr) | C | active | submitted to BALTRAD under `eesur`
+[eesyr](#eesyr) | C | active | submits to BALTRAD under `eesur` /PD20
 
 ## Radar details
