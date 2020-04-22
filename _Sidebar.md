@@ -15,4 +15,4 @@
   - Spain ([[es]])
   - Sweden ([[se]])
   - Switzerland ([[ch]])
-  - Template ([[temp]])
+- Template ([[temp]])
