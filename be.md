@@ -50,4 +50,4 @@ Some gaps due to sd_vvp threshold. /[CN](https://github.com/CeciliaNilsson709)
 
 ### bewid
 
-Ground clutter and overall somewhat messy./[CN](https://github.com/CeciliaNilsson709)
+Ground clutter and overall somewhat messy. /[CN](https://github.com/CeciliaNilsson709)
