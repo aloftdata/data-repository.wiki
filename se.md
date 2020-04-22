@@ -67,6 +67,10 @@ radar | type | radar end date | remarks
 
 ## Radar details
 
+### seang
+
+Height cut off at approx 1500m.
+
 ### sebaa
 
 Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP
