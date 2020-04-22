@@ -1,11 +1,11 @@
 # Belgium
 
-- QA by: Cecilia Nilsson
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709), [Peter Desmet](https://github.com/peterdesmet) 
 - QA date: 2020-04-21
 
 ## General comments
 
-Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination.
+Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination. /[CN](https://github.com/CeciliaNilsson709)
 
 ## Parameters
 
@@ -42,12 +42,12 @@ radar | type | radar end date | remarks
 
 ### behel
 
-Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird.
+Has parameters DBZH, TH, but not VRADH and was therefore not included in the BALTRAD 2019 export. [Doesn't use dual-PRF](https://github.com/enram/globam-dmp/issues/44), which means that the velocity data is badly aliased, making it useless for vol2bird. /[PD](https://github.com/peterdesmet) 
 
 ### bejab
 
-Some gaps due to sd_vvp threshold.
+Some gaps due to sd_vvp threshold. /[CN](https://github.com/CeciliaNilsson709)
 
 ### bewid
 
-Ground clutter and overall somewhat messy.
+Ground clutter and overall somewhat messy./[CN](https://github.com/CeciliaNilsson709)
