@@ -33,9 +33,14 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[plbrz](#plbrz) | C | active | 
+[plgda](#plgda) | C | active | 
+[plleg](#plleg) | C | active | 
+[plpas](#plpas) | C | active | 
+[plpoz](#plpoz) | C | active | 
+[plram](#plram) | C | active | 
+[plrze](#plrze) | C | active | 
+[plswi](#plswi) | C | active | 
+[ptfar](#ptfar) | C | active | 
 
 ## Radar details
-
-### radX
