@@ -1,11 +1,11 @@
 # Poland
 
-- QA by: Baptiste Schmid
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
 - QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31
+- Data tested: 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
-Limited height range from ground to 200 or 400 m a.g.l (all radars but 'plleg'), or to max. 1000 m agl ('plleg'). For 'plleg', holes occur due to sd_vpp_threshold, and possibly for other reasons too. Bird density from 'plleg' is low.
+Limited height range from ground to 200 or 400 m a.g.l (all radars but 'plleg'), or to max. 1000 m agl ('plleg'). For 'plleg', holes occur due to sd_vpp_threshold, and possibly for other reasons too. Bird density from 'plleg' is low. /BS19
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
