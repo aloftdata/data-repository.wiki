@@ -1,11 +1,11 @@
 # Estonia
 
-- QA by: Cecilia Nilsson
-- QA date: 2020-04-21
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
-- Rain contamination, but setting sd_vvp to higher than 2 also excludes all migration.
+- Rain contamination, but setting `sd_vvp` to higher than 2 also excludes all migration.
 - Overall pattern, excluding rain, looks ok. Somewhat low densities. 
 
 ## Parameters
@@ -44,4 +44,3 @@ radar | type | radar end date | remarks
 [eesyr](#eesyr) | C | active | submitted to BALTRAD under `eesur`
 
 ## Radar details
-
