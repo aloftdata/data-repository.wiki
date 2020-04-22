@@ -1,22 +1,11 @@
 # Croatia
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31 /BS19
-
+- Data tested: 2019-09-24 + 2019-10-31 /BS19
 
 ## General comments
-VP are empty of data: no bird density, not clutter. /BS19
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+VP are empty of data: no bird density, not clutter. /BS19
 
 ## Parameters
 
@@ -24,13 +13,13 @@ VP are empty of data: no bird density, not clutter. /BS19
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
 
@@ -44,9 +33,8 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[hrbil](#hrbil) | S | active | 
+[hrosi](#hrosi) | S | active | 
+[hrzag](#hrzag) | S | active | 
 
 ## Radar details
-
-### radX
