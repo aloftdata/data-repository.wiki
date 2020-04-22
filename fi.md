@@ -1,11 +1,11 @@
 # Finland
 
-- QA by: Cecilia Nilsson, 
-- QA date: 2020-04-21
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
+- Data tested: BALTRAD `yyyy-mm-dd` /CN19
 
 ## General comments
 
-Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (filou), but this is to be expected.
+Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected.
 
 ## Parameters
 
