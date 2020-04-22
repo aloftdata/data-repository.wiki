@@ -48,4 +48,4 @@ radar | type | radar end date | remarks
 
 ### filou
 
-Radar at very high latitude: very few bird movements and quite some rain contamination.
+Radar at very high latitude: very few bird movements and, some rain contamination. Time window evaluated was probably too late in season for this site.
