@@ -1,15 +1,14 @@
 # Germany
 
-- QA by: [Baptiste Schmid] (https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31 /BS19
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
+- Data tested: BALTRAD 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
 
 - Bird density unreasonably low (< 30 km2 birds pro night, often even less than 10 birds km2). This contrast with 2018 data from same radars with bird density in autumn up to 200 birds km2. /BS19
-- Gaps in bird density due to sd_vvp_threshold, but also from previous filer are common. /BS19
-- little rain contamination with sd_vvp_threshold. /BS19
-- ground clutter generally not an issue. see possibly 'deasb'. /BS19
+- Gaps in bird density due to `sd_vvp_threshold`, but also from previous filer are common. /BS19
+- Little rain contamination with `sd_vvp_threshold`. /BS19
+- Ground clutter generally not an issue, see possibly `deasb`. /BS19
 - All heights included, no cut-off at higher altitude. /BS19
 - 5 min time resolution, w/o data gaps. /BS19
 
