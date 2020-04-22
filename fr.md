@@ -1,23 +1,12 @@
 # France
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31 /BS19
-
+- Data tested: BALTRAD 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
-Scanning patterns induce unreliable height distribution between scans. Height range is limited for many radar.
-Bird density very low. Few gaps due to sd_vpp_threshold, even less for other reasons. /BS19
 
-<!-- Remove these tags to make the content between it appear
-- Gaps due to sd_vvp_threshold?
-- Gaps not due to sd_vvp_threshold?
-- Large amounts of rain contamination?
-- Ground clutter present?
-- Density seems unreasonably high or low (vid on good night should be ~100 birds/km^2)?
-- Dealiasing required?
-- ...
--->
+Scanning patterns induce unreliable height distribution between scans. Height range is limited for many radar.
+Bird density very low. Few gaps due to `sd_vpp_threshold`, even less for other reasons. /BS19
 
 ## Parameters
 
@@ -69,4 +58,3 @@ radar | type | radar end date | remarks
 [frtro](#frtro) | C | active | 
 
 ## Radar details
-
