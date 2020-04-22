@@ -1,13 +1,13 @@
 # France
 
-- QA by: Baptiste Schmid
-- QA date: 2019-04-22
-- Data tested: 2019-09-24, 2019-10-31
+- QA by: [Baptiste Schmid] (https://github.com/baptischmi) (BS)
+- QA date: 2020-04-21
+- Data tested: 2019-09-24, 2019-10-31 /BS19
 
 
 ## General comments
 Scanning patterns induce unreliable height distribution between scans. Height range is limited for many radar.
-Bird density very low. Few gaps due to sd_vpp_threshold, even less for other reasons.
+Bird density very low. Few gaps due to sd_vpp_threshold, even less for other reasons. /BS19
 
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
