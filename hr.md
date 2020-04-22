@@ -1,6 +1,6 @@
 # Croatia
 
-- QA by: [Baptiste Schmid] (https://github.com/baptischmi) (BS)
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
 - QA date: 2020-04-21
 - Data tested: 2019-09-24, 2019-10-31 /BS19
 
