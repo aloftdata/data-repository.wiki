@@ -1,6 +1,6 @@
 # Denmark
 
-- QA by: Cecilia Nilsson
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709)
 - QA date: 2020-04-21
 
 ## General comments
