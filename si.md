@@ -5,6 +5,8 @@
 
 ## General comments
 
+Siliz has strange pattern with volume density but not VID. Sipaz has many holes due to the sd_vvp threshold.
+
 <!-- Remove these tags to make the content between it appear
 - Gaps due to sd_vvp_threshold?
 - Gaps not due to sd_vvp_threshold?
@@ -46,4 +48,10 @@ radar | type | radar end date | remarks
 
 ## Radar details
 
-### radX
+### siliz
+
+Strange pattern with volume density but not VID.
+
+### sipaz
+
+Many holes due to the sd_vvp threshold.
