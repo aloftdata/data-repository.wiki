@@ -18,5 +18,5 @@
   - Spain ([[es]])
   - Sweden ([[se]])
   - Switzerland ([[ch]])
-  - United Kingdom ([[ch]])
+  - United Kingdom ([[uk]])
 - Template ([[temp]])
