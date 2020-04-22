@@ -1,0 +1,42 @@
+# Switzerland
+
+- QA by: [Firstname Lastname]() (FI)
+- Data tested: BALTRAD yyyy-mm-dd /FI19
+
+## General comments
+
+pvol data contains cleaned data
+
+## Parameters
+
+0: not available, 1: available, 2: poor quality, 3: good quality
+
+param | quality | remarks
+--- | --- | ---
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 1 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
+
+## Volume coverage pattern
+
+scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nrays | where.rscale | params
+---: | ---: | ---: | ---: | ---:| ---: | ---:| :---
+<!-- Remove these tags to make the content between it appear
+1 | 800 | 600 | 0.4998779 | 180 | 360 | 1000 | DBZH, VRADH, TH
+-->
+
+## Radar overview
+
+radar | type | radar end date | remarks
+:--- | :--- | :--- | :---
+[chalb](#chalb) | C | active | 
+[chdol](#chdol) | C | active | 
+[chlem](#chlem) | C | active | 
+[chppm](#chppm) | C | active | 
+[chwei](#chwei) | C | active | 
+
+## Radar details
