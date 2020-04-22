@@ -1,7 +1,7 @@
 # Sweden
 
 - QA by: Cecilia Nilsson
-- QA date: yyyy-mm-dd
+- QA date: 2019-04-22
 
 ## General comments
 
