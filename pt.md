@@ -1,12 +1,11 @@
 # Portugal
 
-- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data tested: 2019-09-24, 2019-10-31 /BS19
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS), [Peter Desmet](https://github.com/peterdesmet) (PD)
+- Data tested: BALTRAD 2019-09-24, 2019-10-31 /BS19
 
 ## General comments
 
-From the three radar assessed ('ptfar', 'ptlis', 'ptprt'), only 'ptprt' provide some quality data, but at irregular time interval, and with very low bird density (< 10 birds km2) /BS19
+From the three radar assessed (`ptfar`, `ptlis`, `ptprt`), only `ptprt` provide some quality data, but at irregular time interval, and with very low bird density (< 10 birds km2) /BS19
 
 ## Parameters
 
@@ -14,13 +13,13 @@ From the three radar assessed ('ptfar', 'ptlis', 'ptprt'), only 'ptprt' provide 
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
-DBZH | ? | 
-TH | ? | 
-CCORH | ? | 
-RHOHV | ? | 
-PHIDP | ? | 
-ZDR | ? | 
+VRADH | 1 | 
+DBZH | 1 | 
+TH | 0 | 
+CCORH | 0 | 
+RHOHV | 0 | 
+PHIDP | 0 | 
+ZDR | 0 | 
 
 ## Volume coverage pattern
 
@@ -34,10 +33,9 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[radX](#radX) | C | active | 
-[radY](#radY) | S | active | 
+[ptfar](#ptfar) | C | active | 
+[ptlis](#ptlis) | C | active | in Flyway 2016 as `ptliz` /PD20
+[ptprt](#ptprt) | C | active | 
+[ptpst](#ptpst) | C | inactive | Not in BALTRAD, listed by OPERA as inactive /PD20
 
 ## Radar details
-
-### radX
-
