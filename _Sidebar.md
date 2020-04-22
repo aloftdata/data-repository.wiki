@@ -11,6 +11,7 @@
   - Netherlands ([[nl]])
   - Poland ([[pl]])
   - Portugal ([[pt]])
+  - Slovenia ([[si]])
   - Spain ([[es]])
   - Sweden ([[se]])
   - Template ([[temp]])
