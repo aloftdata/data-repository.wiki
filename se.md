@@ -1,7 +1,7 @@
 # Sweden
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data tested: BALTRAD `yyyy-mm-dd` /CN19
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
 
 ## General comments
 
@@ -65,7 +65,7 @@ radar | type | radar end date | remarks
 
 ### seang
 
-Height cut off at approx 1500m. /CN19
+Height cut off at approx 1500m. Only data for October evaluated. /CN19
 
 ### seatv
 
@@ -109,6 +109,6 @@ Height cut off at approximately 1800m. /CN19
 
 Height cut off at approximately 1800m. /CN19
 
-### seven
+### sevax
 
-Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. /CN19
+Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. Only data for October evaluated /CN19
