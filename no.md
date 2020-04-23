@@ -1,7 +1,7 @@
 # Norway
 
 - QA by: [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data tested: BALTRAD /PD19
+- Data evaluated: BALTRAD /PD19
 
 ## General comments
 
