@@ -49,6 +49,8 @@ radar | type | radar end date | remarks
 
 Some gaps due to sd_vvp threshold. /CN19
 
+[[images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png]]
+
 ### bewid
 
 - Ground clutter and overall somewhat messy. /CN19
