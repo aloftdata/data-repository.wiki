@@ -13,9 +13,9 @@ pvol are available at BALTRAD, but these do not contain `VRADH` ([unclear why](h
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 0 | 
 DBZH | 1 | 
 TH | 0 | 
+VRADH | 0 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
