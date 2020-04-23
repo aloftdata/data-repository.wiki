@@ -23,6 +23,8 @@ CCORH | 0 |
 RHOHV | 1 | 
 PHIDP | 1 | 
 ZDR | 1 | 
+LDR | 1 | Extra parameter
+WRADH | 1 | Extra parameter
 
 ## Volume coverage pattern
 
