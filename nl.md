@@ -12,9 +12,9 @@ Clean VP with reliable bird density. No rain contamination using the 2m/s `sd_vp
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -50,3 +50,15 @@ radar | type | radar end date | remarks
 [nlhrw](#nlhrw) | C | active | 
 
 ## Radar details
+
+### nldbl
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nldhl_20191020T195004_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nldhl_20191020T195004_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nldhl_20191020T195004_scan_1_VRADH.png">
+
+### nlhrw
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nlhrw_20191022T193504_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nlhrw_20191022T193504_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/nlhrw_20191022T193504_scan_1_VRADH.png">
