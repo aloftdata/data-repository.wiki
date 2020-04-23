@@ -1,7 +1,7 @@
 # Denmark
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD), [Bart Kranstauber](https://github.com/bart1) (BK)
-- Data tested: BALTRAD `2020-04-21` /CN19
+- Data evaluated: BALTRAD `2019-09-24 - 2019-10-31` /CN19
 
 ## General comments
 
