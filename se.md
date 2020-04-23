@@ -14,9 +14,9 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1* | Except for `sekir` /PD20
+VRADH | 1 | 
 CCORH | 1* | Except for `sekir` /PD20
 RHOHV | 0* | 
 PHIDP | 0* | 
@@ -67,48 +67,95 @@ radar | type | radar end date | remarks
 
 Height cut off at approx 1500m. Only data for October evaluated. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_VRADH.png">
+
 ### seatv
 
 Height cut off at approx 1500m. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_VRADH.png">
 
 ### sebaa
 
 - Does have parameters DBZH, ZDR, SNRH, WRADV, SQIH, CCORH, VRADH, TH, SNRV, RHOHV, SQIV, CCORV, VRADV, TV, WRADH, PHIDP, DBZV. /PD20
 - No height cut off. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sebaa_20191003T191500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sebaa_20191003T191500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sebaa_20191003T191500_scan_1_VRADH.png">
+
 ### sehem
 
 Height cut off at approximately 1500m. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_VRADH.png">
 
 ### sehuv
 
 Height cut off at approximately 1800m. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehuv_20191002T220000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehuv_20191002T220000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehuv_20191002T220000_scan_1_VRADH.png">
+
 ### sekaa
 
 Height cut off at approximately 1800m. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_VRADH.png">
 
 ### sekir
 
 - Does not have parameter TH. /PD20
 - No height cut off, but very low densities. Site is the far north, lat 67.7. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekir_20191019T010000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekir_20191019T010000_scan_1_VRADH.png">
+
 ### selek
 
 Height cut off at approximately 1800m. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_VRADH.png">
 
 ### sella
 
 Height cut off at approximately 1500m. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_VRADH.png">
+
 ### seoer
 
 Height cut off at approximately 1800m. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_VRADH.png">
 
 ### seosd
 
 Height cut off at approximately 1800m. /CN19
 
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_VRADH.png">
+
 ### sevax
 
 Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. Only data for October evaluated /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sevax_20191014T090000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sevax_20191014T090000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sevax_20191014T090000_scan_1_VRADH.png">
