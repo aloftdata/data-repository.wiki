@@ -13,9 +13,9 @@ Austria is not sending pvol data to BALTRAD. /PD19
 
 param | quality | remarks
 --- | --- | ---
-VRADH | ? | 
 DBZH | ? | 
 TH | ? | 
+VRADH | ? | 
 CCORH | ? | 
 RHOHV | ? | 
 PHIDP | ? | 
