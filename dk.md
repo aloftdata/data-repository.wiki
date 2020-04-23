@@ -16,9 +16,9 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 1 | 
 PHIDP | 1 | 
