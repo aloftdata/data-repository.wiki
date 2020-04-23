@@ -1,11 +1,11 @@
 # Finland
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data tested: BALTRAD `yyyy-mm-dd` /CN19
+- Data tested: BALTRAD `2020-04-22` /CN19
 
 ## General comments
 
-Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected.
+Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected./CN19
 
 ## Parameters
 
@@ -48,4 +48,4 @@ radar | type | radar end date | remarks
 
 ### filou
 
-Radar at very high latitude: very few bird movements and, some rain contamination. Time window evaluated was probably too late in season for this site.
+Radar at very high latitude: very few bird movements and, some rain contamination. Time window evaluated was probably too late in season for this site. /CN19
