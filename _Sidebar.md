@@ -1,5 +1,6 @@
 - [[Home]]
 - Countries:
+  - Austria ([[at]])
   - Belgium ([[be]])
   - Croatia ([[hr]])
   - Czech Republic ([[cz]])
@@ -9,10 +10,13 @@
   - France ([[fr]])
   - Germany ([[de]])
   - Netherlands ([[nl]])
+  - Norway ([[no]])
   - Poland ([[pl]])
   - Portugal ([[pt]])
+  - Slovakia ([[sk]])
   - Slovenia ([[si]])
   - Spain ([[es]])
   - Sweden ([[se]])
   - Switzerland ([[ch]])
+  - United Kingdom ([[uk]])
 - Template ([[temp]])

@@ -17,10 +17,14 @@ param | quality | remarks
 VRADH | 1 | 
 DBZH | 1 | 
 TH | 1* | Except for `sekir` /PD20
-CCORH | 0 | 
+CCORH | 1* | Except for `sekir` /PD20
 RHOHV | 0* | 
 PHIDP | 0* | 
 ZDR | 0* | 
+LDR | 1* | Extra parameter for all, except for `sekir` and `sebaa` /PD20
+WRADH | 1* | Extra parameter for all, except for `sekir` /PD20
+SNRH | 1* | Extra parameter for all, except for `sekir` /PD20
+SQIH | 1* | Extra parameter for all, except for `sekir` /PD20
 
 ## Volume coverage pattern
 
@@ -69,7 +73,7 @@ Height cut off at approx 1500m. /CN19
 
 ### sebaa
 
-- Does have parameters DBZH, ZDR, VRADH, TH, RHOHV, PHIDP. /PD20
+- Does have parameters DBZH, ZDR, SNRH, WRADV, SQIH, CCORH, VRADH, TH, SNRV, RHOHV, SQIV, CCORV, VRADV, TV, WRADH, PHIDP, DBZV. /PD20
 - No height cut off. /CN19
 
 ### sehem
