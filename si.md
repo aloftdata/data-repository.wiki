@@ -13,9 +13,9 @@
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -38,10 +38,18 @@ radar | type | radar end date | remarks
 
 ## Radar details
 
-### siliz
+### silis
 
-Strange pattern with volume density but not VID./CN19
+Strange pattern with volume density but not VID. /CN19
 
-### sipaz
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_VRADH.png">
+
+### sipas
 
 Many holes due to the `sd_vvp threshold`. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_VRADH.png">
