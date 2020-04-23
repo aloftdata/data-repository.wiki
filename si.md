@@ -1,11 +1,11 @@
 # Slovenia
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data tested: BALTRAD `yyyy-mm-dd` /CN19
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
 
 ## General comments
 
-`siliz` has strange pattern with volume density but not VID. `sipaz` has many holes due to the `sd_vvp threshold`.
+`siliz` has strange pattern with volume density but not VID. `sipaz` has many holes due to the `sd_vvp threshold`./CN19
 
 ## Parameters
 
@@ -40,8 +40,8 @@ radar | type | radar end date | remarks
 
 ### siliz
 
-Strange pattern with volume density but not VID.
+Strange pattern with volume density but not VID./CN19
 
 ### sipaz
 
-Many holes due to the `sd_vvp threshold`.
+Many holes due to the `sd_vvp threshold`. /CN19
