@@ -1,6 +1,6 @@
 # Country
 - QA by: [Bart Kranstauber](https://github.com/bart1) (BK), [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- Data tested: BALTRAD 2019-09-24, 2019-10-31 /BS19
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /BS19
 
 ## General comments
 

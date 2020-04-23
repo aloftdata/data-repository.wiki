@@ -1,7 +1,7 @@
 # Finland
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data tested: BALTRAD 2019-09-24 - 2019-10-31 /CN19
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
 
 ## General comments
 
