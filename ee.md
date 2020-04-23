@@ -1,12 +1,12 @@
 # Estonia
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data tested: BALTRAD `yyyy-mm-dd` /CN19
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD), [Bart Kranstauber](https://github.com/bart1) (BK)
+- Data tested: BALTRAD `2020-04-22` /CN19
 
 ## General comments
 
 - Rain contamination, but setting `sd_vvp` to higher than 2 also excludes all migration.
-- Overall pattern, excluding rain, looks ok. Somewhat low densities. 
+- Overall pattern, excluding rain, looks ok. Somewhat low densities. /CN19
 
 ## Parameters
 
@@ -35,6 +35,8 @@ Both radars have the same scanning pattern and only slightly differ in the PRF a
 |  5| 6.6625|     500|    500|     7.0|   544|   360|    300|DBZH, VRADH, TH |
 |  6| 6.6625|     500|    500|     9.0|   423|   360|    300|DBZH, VRADH, TH |
 |  7| 6.6625|     500|    500|    11.0|   346|   360|    300|DBZH, VRADH, TH |
+
+/BK19
 
 ## Radar overview
 
