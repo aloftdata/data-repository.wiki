@@ -13,9 +13,9 @@ VPs show very low bird density, but seems otherwise to deliver good quality data
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
