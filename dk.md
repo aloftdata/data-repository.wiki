@@ -74,6 +74,54 @@ radar | type | radar end date | remarks
 
 ## Radar details
 
+### dkbor
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010000_scan_1_vcp_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010000_scan_1_vcp_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010000_scan_1_vcp_1_VRADH.png">
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010500_scan_1_vcp_2_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010500_scan_1_vcp_2_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkbor_20191016T010500_scan_1_vcp_2_VRADH.png">
+
+### dkrom
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224000_scan_1_vcp_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224000_scan_1_vcp_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224000_scan_1_vcp_1_VRADH.png">
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224500_scan_1_vcp_2_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224500_scan_1_vcp_2_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkrom_20191020T224500_scan_1_vcp_2_VRADH.png">
+
+### dksin
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012000_scan_1_vcp_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012000_scan_1_vcp_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012000_scan_1_vcp_1_VRADH.png">
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012500_scan_1_vcp_2_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012500_scan_1_vcp_2_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dksin_20191003T012500_scan_1_vcp_2_VRADH.png">
+
+### dkste
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213000_scan_1_vcp_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213000_scan_1_vcp_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213000_scan_1_vcp_1_VRADH.png">
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213500_scan_1_vcp_2_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213500_scan_1_vcp_2_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkste_20191005T213500_scan_1_vcp_2_VRADH.png">
+
 ### dkvir
 
-Messier than other Danish radars./CN19
+Messier than other Danish radars. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203000_scan_1_vcp_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203000_scan_1_vcp_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203000_scan_1_vcp_1_VRADH.png">
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203500_scan_1_vcp_2_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203500_scan_1_vcp_2_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/dkvir_20191003T203500_scan_1_vcp_2_VRADH.png">
