@@ -8,16 +8,15 @@
 
 VP empty of bird density, with only some rare precipitation events occurring. /BS19
 
-
 ## Parameters
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -38,5 +37,30 @@ radar | type | radar end date | remarks
 [skjav](#skjav) | C | active | 
 [skkoj](#skkoj) | C | active | 
 [skkub](#skkub) | C | active | 
+[sklaz](#sklaz) | C | active | 
 
 ## Radar details
+
+### skjav
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skjav_20191010T124503_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skjav_20191010T124503_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skjav_20191010T124503_scan_1_VRADH.png">
+
+### skkoj
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkoj_20190930T065504_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkoj_20190930T065504_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkoj_20190930T065504_scan_1_VRADH.png">
+
+### skkub
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkub_20191010T025002_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkub_20191010T025002_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/skkub_20191010T025002_scan_1_VRADH.png">
+
+### sklaz
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sklaz_20191009T114004_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sklaz_20191009T114004_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sklaz_20191009T114004_scan_1_VRADH.png">
