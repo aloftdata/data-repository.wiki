@@ -46,6 +46,64 @@ radar | type | radar end date | remarks
 
 ## Radar details
 
-### filou
+### fianj
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fianj_20190927T231500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fianj_20190927T231500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fianj_20190927T231500_scan_1_VRADH.png">
+
+### fiika
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiika_20191014T191500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiika_20191014T191500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiika_20191014T191500_scan_1_VRADH.png">
+
+### fikes
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikes_20190927T211500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikes_20190927T211500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikes_20190927T211500_scan_1_VRADH.png">
+
+### fikor
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikor_20190926T221500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikor_20190926T221500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikor_20190926T221500_scan_1_VRADH.png">
+
+### fikuo
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikuo_20190927T231500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikuo_20190927T231500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fikuo_20190927T231500_scan_1_VRADH.png">
+
+### filuo
 
 Radar at very high latitude: very few bird movements and, some rain contamination. Time window evaluated was probably too late in season for this site. /CN19
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/filuo_20191002T184500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/filuo_20191002T184500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/filuo_20191002T184500_scan_1_VRADH.png">
+
+### fipet
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fipet_20191005T190000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fipet_20191005T190000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fipet_20191005T190000_scan_1_VRADH.png">
+
+### fiuta
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiuta_20190927T193000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiuta_20190927T193000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fiuta_20190927T193000_scan_1_VRADH.png">
+
+### fivan
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivan_20190925T220000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivan_20190925T220000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivan_20190925T220000_scan_1_VRADH.png">
+
+### fivim
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivim_20190927T233000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivim_20190927T233000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/fivim_20190927T233000_scan_1_VRADH.png">
