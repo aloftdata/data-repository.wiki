@@ -13,9 +13,9 @@ From the three radar assessed (`ptfar`, `ptlis`, `ptprt`), only `ptprt` provide 
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 0 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -39,3 +39,8 @@ radar | type | radar end date | remarks
 [ptpst](#ptpst) | C | inactive | Not in BALTRAD, listed by OPERA as inactive /PD20
 
 ## Radar details
+
+### ptfar
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/ptfar_20190927T224500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/ptfar_20190927T224500_scan_1_VRADH.png">
