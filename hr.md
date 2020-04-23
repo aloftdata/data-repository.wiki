@@ -13,9 +13,9 @@ VP are empty of data: no bird density, not clutter. /BS19
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 1 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -38,3 +38,21 @@ radar | type | radar end date | remarks
 [hrzag](#hrzag) | S | active | 
 
 ## Radar details
+
+### hrbil
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrbil_20191002T225000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrbil_20191002T225000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrbil_20191002T225000_scan_1_VRADH.png">
+
+### hrosi
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrosi_20191002T225000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrosi_20191002T225000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrosi_20191002T225000_scan_1_VRADH.png">
+
+### hrzag
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrzag_20191002T225000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrzag_20191002T225000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/hrzag_20191002T225000_scan_1_VRADH.png">
