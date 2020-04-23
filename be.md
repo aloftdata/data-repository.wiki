@@ -13,9 +13,9 @@ Overall bejab looks good while bewid seems to have more issues. Some gaps due to
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1* | 
 DBZH | 1 | 
 TH | 0* | 
+VRADH | 1* | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
@@ -49,16 +49,16 @@ radar | type | radar end date | remarks
 
 Some gaps due to sd_vvp threshold. /CN19
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bejab_20191023T023000_scan_1_VRADH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bejab_20191023T023000_scan_1_VRADH.png">
 
 ### bewid
 
 - Ground clutter and overall somewhat messy. /CN19
 - Has hardware problems since 2020-04-03 and decided to stop submitting to third parties (including BALTRAD) until fixed. Should be automatically submit again at later point. /PD20
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bewid_20191002T225016_scan_1_VRADH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bewid_20191002T225016_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bewid_20191002T225016_scan_1_VRADH.png">
 
 ### bezav
 
