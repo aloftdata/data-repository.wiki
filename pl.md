@@ -13,9 +13,9 @@ Limited height range from ground to 200 or 400 m a.g.l (all radars but `plleg`),
 
 param | quality | remarks
 --- | --- | ---
-VRADH | 1 | 
 DBZH | 1 | 
 TH | 0 | 
+VRADH | 1 | 
 CCORH | 0 | 
 RHOHV | 0 | 
 PHIDP | 0 | 
