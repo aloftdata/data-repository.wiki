@@ -5,7 +5,7 @@
 
 ## General comments
 
-`siliz` has strange pattern with volume density but not VID. `sipaz` has many holes due to the `sd_vvp threshold`./CN19
+`silis` has strange pattern with volume density but not VID. `sipas` has many holes due to the `sd_vvp threshold`./CN19
 
 ## Parameters
 
