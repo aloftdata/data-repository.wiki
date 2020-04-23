@@ -49,7 +49,8 @@ radar | type | radar end date | remarks
 
 Some gaps due to sd_vvp threshold. /CN19
 
-[[images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png]]
+<img src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png" width=300>
+<img src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/bejab_20191023T023000_scan_1_VRADH.png" width=300>
 
 ### bewid
 
