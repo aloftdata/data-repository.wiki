@@ -1,14 +1,14 @@
 # Denmark
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data tested: BALTRAD `yyyy-mm-dd` /CN19
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet] (PD)(https://github.com/peterdesmet), [Bart Kranstauber](https://github.com/bart1) (BK)
+- Data tested: BALTRAD `2020-04-21` /CN19
 
 ## General comments
 
 - VCP issues, alternating scans seem heavily filtered (?).
 - No obvious problems with gaps in data or ground clutter.
 - Some rain contamination events, but not many.
-- Overall patterns of bird activity look good and reasonable. 
+- Overall patterns of bird activity look good and reasonable./CN19 
 
 ## Parameters
 
@@ -28,7 +28,7 @@ WRADH | 1 | Extra parameter for all /PD20
 
 ## Volume coverage pattern
 
-The Danish radars seem to have two main VCP's, on the full 5 minutes scans generally look like this (for DK/SIN, with slight variation in elevation angles):
+The Danish radars seem to have two main VCP's, on the full 5 minutes scans generally look like this (for DK/SIN, with slight variation in elevation angles): 
 
 ### on the full 10 minutes (00:00, 00:10, ...)
 
@@ -60,7 +60,7 @@ The Danish radars seem to have two main VCP's, on the full 5 minutes scans gener
 |  9| 47.2|    13.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
 | 10| 47.2|    15.0|   239|   360|    500|DBZH, RHOHV, PHIDP, ZDR, VRADH, TH |
 
-DK/VIR and DK/BOR have slightly fewer scans but roughly cover the same elevation angle range. DK/VIR also has a 89 degree scan.
+DK/VIR and DK/BOR have slightly fewer scans but roughly cover the same elevation angle range. DK/VIR also has a 89 degree scan. /BK19
 
 ## Radar overview
 
@@ -76,4 +76,4 @@ radar | type | radar end date | remarks
 
 ### dkvir
 
-Messier than other Danish radars
+Messier than other Danish radars./CN19
