@@ -54,3 +54,83 @@ radar | type | radar end date | remarks
 [eszar](#eszar) | C | active | 
 
 ## Radar details
+
+### esalm
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esalm_20191026T203008_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esalm_20191026T203008_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esalm_20191026T203008_scan_1_VRADH.png">
+
+### esbad
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbad_20190925T221008_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbad_20190925T221008_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbad_20190925T221008_scan_1_VRADH.png">
+
+### esbar
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbar_20191015T202007_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbar_20191015T202007_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esbar_20191015T202007_scan_1_VRADH.png">
+
+### escor
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/escor_20191003T001008_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/escor_20191003T001008_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/escor_20191003T001008_scan_1_VRADH.png">
+
+### eslid
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eslid_20191021T220113_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eslid_20191021T220113_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eslid_20191021T220113_scan_1_VRADH.png">
+
+### esmad
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmad_20191025T014113_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmad_20191025T014113_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmad_20191025T014113_scan_1_VRADH.png">
+
+### esmal
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmal_20191022T021008_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmal_20191022T021008_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmal_20191022T021008_scan_1_VRADH.png">
+
+### esmur
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmur_20191016T205112_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmur_20191016T205112_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esmur_20191016T205112_scan_1_VRADH.png">
+
+### espma
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/espma_20191025T213007_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/espma_20191025T213007_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/espma_20191025T213007_scan_1_VRADH.png">
+
+### essan
+
+
+
+### essev
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essev_20191023T002112_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essev_20191023T002112_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essev_20191023T002112_scan_1_VRADH.png">
+
+### essse
+
+
+
+### esval
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esval_20191016T011111_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esval_20191016T011111_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/esval_20191016T011111_scan_1_VRADH.png">
+
+### eszar
+
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eszar_20191002T221007_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eszar_20191002T221007_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/eszar_20191002T221007_scan_1_VRADH.png">
