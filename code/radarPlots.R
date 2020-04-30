@@ -12,8 +12,12 @@ url <-
   )
 table <- gsheet2tbl(url)
 table$representative_timestamp[table$representative_timestamp=='none']<-NA
+table$representative_timestamp[table$radar_code=='essse']<-"2019-10-25 21:31:00"
+table$representative_timestamp[table$radar_code=='essan']<-"2019-10-08 19:10:00"
+
 toRun <-
   na.omit(table[, c('radar_code', 'representative_timestamp')])
+toRun<-toRun[toRun$representative_timestamp!='-',]
 pdf <-
   data.frame(
     min = c(-10, 10, 0, -pi),
@@ -37,7 +41,7 @@ toRun$representative_timestamp[toRun$radar_code=='frbol']<-"2019-09-30 20:30:00"
 
 
 toRun<-toRun[!(toRun$radar_code %in% c('ptlis','ptprt')),]
-for (i in 61:nrow(toRun)) {
+for (i in 1:nrow(toRun)) {
   flr<-ifelse(toRun$radar_code[i]%in%c('eslid', 'esmur'), '5 mins', 'mins')
   if(toRun$radar_code[i]%in%c('hrbil','hrosi','hrzag'))
     flr<-'15 mins'
@@ -50,7 +54,7 @@ for (i in 61:nrow(toRun)) {
   )
   if(!is.na(toRun[i,]$vcp)){
     ts<-ts+0:( toRun[i,]$vcp/5-1)*300
-   
+
   }
   for(ti in 1:length(ts)){
     t<-ts[ti]
@@ -65,7 +69,7 @@ for (i in 61:nrow(toRun)) {
       vc<-''
       if(length(ts)!=1){
         vc<-paste0('_vcp_',which(t==ts))
-        
+
       }
       ft<-if(length(ts)==1){ft<-as.POSIXct(toRun$representative_timestamp[i], tz = 'UTC')}else{ft<-t}
       file <- sprintf(
@@ -75,7 +79,7 @@ for (i in 61:nrow(toRun)) {
         scan, vc,
         param
       )
-      
+      message(file)
       if (!file.exists(file)) {
         message(file)
         pdfs <- pdf[unlist(lapply(pdf$par, '%in%', x = param)),]
