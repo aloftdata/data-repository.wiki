@@ -111,7 +111,9 @@ radar | type | radar end date | remarks
 
 ### essan
 
-
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essan_20191008T191000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essan_20191008T191000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essan_20191008T191000_scan_1_VRADH.png">
 
 ### essev
 
@@ -121,7 +123,9 @@ radar | type | radar end date | remarks
 
 ### essse
 
-
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essse_20191025T213100_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essse_20191025T213100_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/essse_20191025T213100_scan_1_VRADH.png">
 
 ### esval
 
