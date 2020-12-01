@@ -11,6 +11,8 @@
 - Little information on rain contamination. /BS19
 - Ground clutter do not seem to be an issue. /BS19
 
+In the polar volume data there seems to be an inconsistency in the range scale where some times the rscale is 500 m and sometimes a 1000m. Looking at the ppi this does not seem real as often the static objects shift closer and further form the radar.
+
 ## Parameters
 
 0: not available, 1: available, 2: poor quality, 3: good quality
