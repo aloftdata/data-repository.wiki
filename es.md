@@ -6,7 +6,7 @@ AEMET 2015-03-01 - 2015-04-05 and 2012-04-01 - 2012-04-30 /NW
 
 ## General comments
 
-- AEMET applies a non-precipitative filter to all data they store which removes bird echoes and renders it useless for biological purposes. HDF5 format is not suitable nor IRIS format. The only Spanish radar data suitable for bird analyses are the Basque and Catalonian non-AEMET data. /NW
+- AEMET applies a non-precipitative filter to all data they store which removes bird echoes and renders it useless for biological purposes. HDF5 format is not suitable nor IRIS format. The only Spanish radar data suitable for bird analyses are the Basque and Catalonian non-AEMET data, not available through ENRAM. /NW
 - Limited height range from ground level to 800 m a.g.l. /BS19
 - Low bird density (often below 10 bird km2), and some radars (`essan`, `essse`) had no nocturnal migration visible. /BS19
 - `sd_vvp_threshold` at 2 m/s creates gaps. /BS19
