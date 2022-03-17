@@ -1,6 +1,6 @@
 # Spain
 
-- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS), [Nadja Weisshaupt] (NW)
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS), [Nadja Weisshaupt](https://github.com/nwhpt) (NW)
 - Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /BS19; 
 AEMET 2015-03-01 - 2015-04-05 and 2012-04-01 - 2012-04-30 /NW
 
