@@ -7,7 +7,7 @@
 
 - Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected./CN19
 
-- 2014-2017: Generally good densities, but dealiasing does not work in many (most?) cases given low unambiguous velocity of Finnish data. Velocities and directions and consequently MTRs must be interpreted cautiously. Same problem in all data checked up to 2021. Will persist as long as velocities are processed the same. /NW
+- 2014-2017: Generally good densities, but dealiasing fails in many (most?) cases given low unambiguous velocity of Finnish data. Velocities and directions and consequently MTRs must be interpreted cautiously. Same problem in all data checked up to 2021. Will persist as long as velocities are processed the same. /NW
 
 ## Parameters
 
