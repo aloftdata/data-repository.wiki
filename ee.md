@@ -1,12 +1,13 @@
 # Estonia
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD), [Bart Kranstauber](https://github.com/bart1) (BK)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD), [Bart Kranstauber](https://github.com/bart1) (BK), [Nadja Weisshaupt] (https://github.com/nwhpt) (NW)
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19; May+Sept 2014-2017 NW
 
 ## General comments
 
 - Rain contamination, but setting `sd_vvp` to higher than 2 also excludes all migration.
 - Overall pattern, excluding rain, looks ok. Somewhat low densities. /CN19
+- 2014-2017: precipitation often problematic; in EEHAR and EESUR overall too low densities representative of migration intensity; velocities and directions unreliable and messy, problem with dealiasing (as in Finnish data). Same problems are highly likely persisting in more recent data. To be used with great care. NW
 
 ## Parameters
 
