@@ -1,11 +1,13 @@
 # Finland
 
-- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
+- QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Nadja Weisshaupt](https://github.com/nwhpt) (NW)
+- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19; May+Sept 2014-2017, 2018-2021 /NW
 
 ## General comments
 
-Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected./CN19
+- Generally looks good, some rain contamination but not much. Densities seem reasonable according to what we have seen before, except for high north (`filou`), but this is to be expected./CN19
+
+- 2014-2017: Generally good densities, but dealiasing does not work in many (most?) cases given low unambiguous velocity of Finnish data. Velocities and directions and consequently MTRs must be interpreted cautiously. Same problem in all data checked up to 2021. Will persist as long as velocities are processed the same. /NW
 
 ## Parameters
 
