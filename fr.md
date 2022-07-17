@@ -2,25 +2,38 @@
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
 - Data evaluated: 
+
 > BALTRAD 2019-09-24 - 2019-10-31 /BS19
+
 > BALTRAD 2014-04-03, 2014-10-03, 2015-04-03, 2015-10-03, 2016-04-03, 2016-10-03, 2017-03-31, 2017-10-07 /BS22
 
 ## General comments
 
-Scanning patterns induce unreliable height distribution between scans. /BS19: see ppi below.
+Scanning patterns induce unreliable height distribution between scans. 
+
+/BS19: see ppi below.
 > Height range is limited for many radar.
 > Bird density very low. Few gaps due to `sd_vpp_threshold`, even less for other reasons. 
 
 /BS22:
 > Dealiased_perc between 0 (most frequent; 2016 and 2017 nearly always 0, but frpla frtra on 2017-10-07) to 21% (e.g. frpla 2015-10-03).
+
 > wavelength 5.3, ALSO for S_BAND radars (see radar list below)!
+
 > DualPol_filtering_perc 0%
+
 > singlePol_filtering_perc 100%
+
 > n from 50 to 97 (low variation between radar for a given date).
+
 > Height cut-off most strongly in 2017-03-31, across years for some radars (e.g. fropo, frbol, frnan, fropo) and to various degree for other radar (e.g. frtre, frtro).
+
 > minor rain contamination (e.g. frtro 2015-04-03). 
+
 > Gaps during strong migration.
+
 > no flight barbs in plots from 2016-04-03
+
 > CONCLUSION: adjust default wavelength for C-band radar, no absolute migration intensity because of frequent height cut-off.
 
 ## Parameters
