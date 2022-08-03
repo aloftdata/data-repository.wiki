@@ -3,7 +3,7 @@
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
 - Data evaluated:   
 BALTRAD 2019-09-24 - 2019-10-31 /CN19.  
-BALTRAD 2012 - 2017. Single days in multiple years in April/May and August/September/CN22.  
+BALTRAD 2012 - 2017. Single days in multiple years in April/May and August/September. /CN22.  
 
 ## General comments
 
