@@ -1,9 +1,20 @@
 # Sweden
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
+- Data evaluated:   
+BALTRAD 2019-09-24 - 2019-10-31 /CN19.  
+BALTRAD 2012 - 2017. Single days in multiple years in April/May and August/September/CN22.  
 
 ## General comments
+
+- BALTRAD 2012-2017: Large data gaps in 2013-2014, and no data in 2017. Overall data looks ok, bird signals are generally weak as we have seen before, and gets weaker the more north. Almost none have speed and direction indicated. In some cases biological signals are filtered out by the default sd_vvp (2), and there are some cases of rain contamination.   
+Settings checked:  
+dealiased_perc: Ok, almost always, 100 but sometimes around 95-97% for certain radars certain days.  
+wavelength: Ok, 5.35   
+dualPol_filtering_perc: Ok, 0.00  
+singlePol_filtering_peerc: Ok, 100.00  
+n: Very variable, between 14 and 96  
+/CN22
 
 - Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260). /PD20
 - Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level). /CN19
@@ -64,8 +75,8 @@ radar | type | radar end date | remarks
 ## Radar details
 
 ### seang
-
-Height cut off at approx 1500m. Only data for October evaluated. /CN19
+- BALTRAD 2012-2017: Birds present, rain contamination also present. /CN22     
+- BALTRAD 2019: Height cut off at approx 1500m. Only data for October evaluated. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_TH.png">
@@ -73,16 +84,22 @@ Height cut off at approx 1500m. Only data for October evaluated. /CN19
 
 ### seatv
 
-Height cut off at approx 1500m. /CN19
+BALTRAD 2019: Height cut off at approx 1500m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_VRADH.png">
 
+
+### searl
+- BALTRAD 2012-2017: Birds present, very weak signals. Rain contamination occurs /CN22
+- Radar now inactive, see nearby [sebaa](#sebaa).
+
+
 ### sebaa
 
 - Does have parameters DBZH, ZDR, SNRH, WRADV, SQIH, CCORH, VRADH, TH, SNRV, RHOHV, SQIV, CCORV, VRADV, TV, WRADH, PHIDP, DBZV. /PD20
-- No height cut off. /CN19
+- BALTRAD 2019: No height cut off. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sebaa_20191003T191500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sebaa_20191003T191500_scan_1_TH.png">
@@ -90,15 +107,16 @@ Height cut off at approx 1500m. /CN19
 
 ### sehem
 
-Height cut off at approximately 1500m. /CN19
+- BALTRAD 2012-2017: Note that code then was sease. Birds present, very weak signals, and default sd_vvp filters out much of what is there./CN22
+- BALTRAD 2019: Height cut off at approximately 1500m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehem_20191003T191500_scan_1_VRADH.png">
 
 ### sehuv
-
-Height cut off at approximately 1800m. /CN19
+- BALTRAD 2012-2017: Note that code then was sehud. Birds present, very weak signals /CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehuv_20191002T220000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sehuv_20191002T220000_scan_1_TH.png">
@@ -106,47 +124,48 @@ Height cut off at approximately 1800m. /CN19
 
 ### sekaa
 
-Height cut off at approximately 1800m. /CN19
+- BALTRAD 2012-2017: Note that code then was sekkr. Birds present, very weak signals, and default sd_vvp filters out much of what is there. Dealising sometimes 95 percent/CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_VRADH.png">
 
 ### sekir
-
+- BALTRAD 2012-2017: Plotting doesn't work in midnightsun conditions. Some birds might be present, very weak signals if so /CN22
 - Does not have parameter TH. /PD20
-- No height cut off, but very low densities. Site is the far north, lat 67.7. /CN19
+- BALTRAD 2019: No height cut off, but very low densities. Site is the far north, lat 67.7. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekir_20191019T010000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekir_20191019T010000_scan_1_VRADH.png">
 
 ### selek
-
-Height cut off at approximately 1800m. /CN19
+- BALTRAD 2012-2017: Birds present, very weak signals, and default sd_vvp filters birds./CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/selek_20191002T203000_scan_1_VRADH.png">
 
 ### sella
-
-Height cut off at approximately 1500m. /CN19
+- BALTRAD 2012-2017: Note that code then was selul: High latitude site. Lots of ground clutter, also remaining in the biological reflectivity. No obvious bird signals. /CN22
+- BALTRAD 2019: Height cut off at approximately 1500m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sella_20190927T223000_scan_1_VRADH.png">
 
 ### seoer
-
-Height cut off at approximately 1800m. /CN19
+- BALTRAD 2012-2017: Note that code then was seovi. Birds present, very weak signals /CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seoer_20190927T201500_scan_1_VRADH.png">
 
 ### seosd
-
-Height cut off at approximately 1800m. /CN19
+- BALTRAD 2012-2017: Note that code then was seosu. No obvious bird signals /CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_TH.png">
