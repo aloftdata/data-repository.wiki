@@ -83,8 +83,8 @@ radar | type | radar end date | remarks
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seang_20191004T233000_scan_1_VRADH.png">
 
 ### seatv
-
-BALTRAD 2019: Height cut off at approx 1500m. /CN19
+- BALTRAD 2012-2017: Note that code then was sevil: Birds present, default sd_vvp seems too high. /CN22
+- BALTRAD 2019: Height cut off at approx 1500m. /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seatv_20191003T194500_scan_1_TH.png">
@@ -172,8 +172,9 @@ BALTRAD 2019: Height cut off at approx 1500m. /CN19
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/seosd_20191002T204500_scan_1_VRADH.png">
 
 ### sevax
-
-Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. Only data for October evaluated /CN19
+       
+- BALTRAD 2012-2017: Note that code then was sevar. Birds present, some rain contamination. Dealias percent sometimes 96% /CN22
+- BALTRAD 2019: Height cut off at approximately 1800m. Some ground clutter, a bit overall messy. Only data for October evaluated /CN19
 
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sevax_20191014T090000_scan_1_DBZH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sevax_20191014T090000_scan_1_TH.png">
