@@ -58,9 +58,9 @@ radar | type | radar end date | remarks
 [sehud](#sehud) | C | 2016-11-15 | Replaced by `sehuv` /PD20
 [sehuv](#sehuv) | C | active | 
 [sekaa](#sekaa) | C | active | 
-[sekir](#sekir) | C | active | Will be replaced by `sekrn` at some point. /PD20
+[sekir](#sekir) | C | 2020 | Replaced by `sekrn`. /CN22
 [sekkr](#sekkr) | C | 2018-08-06 | Replaced by `sekaa` /PD20
-[sekrn](#sekrn) | C | inactive | 
+[sekrn](#sekrn) | C | active | 
 [selek](#selek) | C | active | 
 [sella](#sella) | C | active | 
 [selul](#selul) | C | 2018-08-19 | Replaced by `sella` /PD20
@@ -131,8 +131,8 @@ radar | type | radar end date | remarks
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_TH.png">
 <img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sekaa_20191003T201500_scan_1_VRADH.png">
 
-### sekir
-- BALTRAD 2012-2017: Plotting doesn't work in midnightsun conditions. Some birds might be present, very weak signals if so. /CN22
+### sekrn
+- BALTRAD 2012-2017: Note that code then was sekir. Plotting doesn't work in midnightsun conditions. Some birds might be present, very weak signals if so. /CN22
 - Does not have parameter TH. /PD20
 - BALTRAD 2019: No height cut off, but very low densities. Site is the far north, lat 67.7. /CN19
 
