@@ -1,11 +1,15 @@
 # Poland
 
-- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /BS19
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS),  [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN) 
+- Data evaluated:  
+BALTRAD 2019-09-24 - 2019-10-31 /BS19
+BALTRAD 2012 - 2017 /CN22
 
 ## General comments
 
-Limited height range from ground to 200 or 400 m a.g.l (all radars but `plleg`), or to max. 1000 m agl (`plleg`). For `plleg`, holes occur due to `sd_vpp_threshold`, and possibly for other reasons too. Bird density from `plleg` is low. /BS19
+- BALTRAD 2019: Limited height range from ground to 200 or 400 m a.g.l (all radars but `plleg`), or to max. 1000 m agl (`plleg`). For `plleg`, holes occur due to `sd_vpp_threshold`, and possibly for other reasons too. Bird density from `plleg` is low. /BS19. 
+- BALTRAD 2012-2017: Limited time range available, 2016-10-24 - 2017-11-24.
+Looks like there might be ok bird data, but only 2-4 height bins available per radar, and none higher than 1000m. /CN22
 
 ## Parameters
 
