@@ -1,14 +1,14 @@
 # Denmark
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD), [Bart Kranstauber](https://github.com/bart1) (BK)
-- Data evaluated: BALTRAD `2019-09-24 - 2019-10-31` /CN19
+- Data evaluated:   
+BALTRAD `2019-09-24 - 2019-10-31` /CN19   
+BALTRAD 2012-2017 /CN22
 
 ## General comments
 
-- VCP issues, alternating scans seem heavily filtered (?).
-- No obvious problems with gaps in data or ground clutter.
-- Some rain contamination events, but not many.
-- Overall patterns of bird activity look good and reasonable./CN19 
+- BALTRAD 2019: VCP issues, alternating scans seem heavily filtered (?). No obvious problems with gaps in data or ground clutter. Some rain contamination events, but not many, Overall patterns of bird activity look good and reasonable./CN19 
+- BALTRAD 2012-2017: No biological reflectivity at all, but DBZH looks normal. Wavelength is wrong for all radars (0.0533, should be aprox. 5.33). /CN22  
 
 ## Parameters
 
