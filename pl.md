@@ -2,7 +2,7 @@
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS),  [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN) 
 - Data evaluated:  
-BALTRAD 2019-09-24 - 2019-10-31 /BS19
+BALTRAD 2019-09-24 - 2019-10-31 /BS19  
 BALTRAD 2012 - 2017 /CN22
 
 ## General comments
