@@ -1,12 +1,18 @@
 # Slovakia
 
-- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- QA date: 2020-04-21
-- Data evaluated: 2019-09-24 - 2019-10-31 /BS19
+- QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS), [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
+- QA date: 2020-04-21, 2022-08-09
+- Data evaluated:   
+BALTRAD 2019-09-24 - 2019-10-31 /BS19  
+BALTRAD 2012-2017 /CN22 
 
 ## General comments
 
-VP empty of bird density, with only some rare precipitation events occurring. /BS19
+VP empty of bird density, with only some rare precipitation events occurring. /BS19    
+  
+Data available between 2016-10-25 and 2017-12-31. Very little reflectivity at 
+all, some seem to have some bird signals in DBHZ, but not retained in volume
+densitiy. Dealiasing at 0%. /CN22
 
 ## Parameters
 
