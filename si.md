@@ -1,11 +1,17 @@
 # Slovenia
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /CN19
+- Data evaluated:   
+BALTRAD 2019-09-24 - 2019-10-31 /CN19  
+
+BALTRAD 2012-2017 /CN22
 
 ## General comments
 
-`silis` has strange pattern with volume density but not VID. `sipas` has many holes due to the `sd_vvp threshold`./CN19
+`silis` has strange pattern with volume density but not VID. `sipas` has many holes due to the `sd_vvp threshold`./CN19  
+   
+BALTRAD 2012-2017: Looks good, good bird signals, but need to decrease sd_vvp to fill in some holes. /CN22
+
 
 ## Parameters
 
