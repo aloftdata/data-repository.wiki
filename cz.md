@@ -1,11 +1,16 @@
 # Czech Republic
 
 - QA by: [Baptiste Schmid](https://github.com/baptischmi) (BS)
-- Data evaluated: BALTRAD 2019-09-24 - 2019-10-31 /BS19
+- Data evaluated:  
+BALTRAD 2019-09-24 - 2019-10-31 /BS19  
+BALTRAD 2012-2017 /CN22
 
 ## General comments
 
 VPs show very low bird density, but seems otherwise to deliver good quality data. /BS19
+    
+Looks good, some rain contamination. Data only avaiable from 2016-10-24 to 2017-12-31 /CN22
+
 
 ## Parameters
 
