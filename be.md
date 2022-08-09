@@ -1,11 +1,15 @@
 # Belgium
 
 - QA by: [Cecilia Nilsson](https://github.com/CeciliaNilsson709) (CN), [Peter Desmet](https://github.com/peterdesmet) (PD)
-- Data evaluated: BALTRAD, 2019-09-24 - 2019-10-31, /CN19
+- Data evaluated:   
+BALTRAD, 2019-09-24 - 2019-10-31, /CN19  
+BALTRAD 2012-2017 /CN22  
 
 ## General comments
 
 Overall bejab looks good while bewid seems to have more issues. Some gaps due to sd_vvp in bejab, ground clutter issues in bewid. Some rain contamination. /CN19
+  
+BALTRAD 2012-2017: Only 1.5 months of data available at end of 2017, and only for bewid. Not evaluated further. /CN22
 
 ## Parameters
 
