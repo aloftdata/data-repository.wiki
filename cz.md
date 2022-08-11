@@ -9,7 +9,7 @@ BALTRAD 2012-2017 /CN22
 
 VPs show very low bird density, but seems otherwise to deliver good quality data. /BS19
     
-Looks good, some rain contamination. Data only avaiable from 2016-10-24 to 2017-12-31 /CN22
+Looks good, some rain contamination. Data only available from 2016-10-24 to 2017-12-31 /CN22
 
 
 ## Parameters
