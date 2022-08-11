@@ -34,7 +34,7 @@ Scanning patterns induce unreliable height distribution between scans.
 
 > no flight barbs in plots from 2016-04-03
 
-> CONCLUSION: adjust default wavelength for C-band radar, no absolute migration intensity because of frequent height cut-off.
+> CONCLUSION: adjust default wavelength for S-band radar, no absolute migration intensity because of frequent height cut-off.
 
 ## Parameters
 
