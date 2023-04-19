@@ -1,1 +1,1 @@
-**GloBAM radar data quality assessment** - Contact [Peter Desmet](mailto:peter.desmet@inbo.be) if you want to make contributions to this wiki.
+**Radar data quality assessment** - Contact [Peter Desmet](mailto:peter.desmet@inbo.be) if you want to make contributions to this wiki.
