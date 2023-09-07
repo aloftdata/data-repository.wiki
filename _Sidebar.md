@@ -9,6 +9,7 @@
   - Finland ([[fi]])
   - France ([[fr]])
   - Germany ([[de]])
+  - Israel ([[il]])
   - Netherlands ([[nl]])
   - Norway ([[no]])
   - Poland ([[pl]])
