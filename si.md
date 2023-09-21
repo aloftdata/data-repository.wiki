@@ -49,14 +49,14 @@ radar | type | radar end date | remarks
 
 Strange pattern with volume density but not VID. /CN19
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/silis_20191003T220000_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/silis_20191003T220000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/silis_20191003T220000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/silis_20191003T220000_scan_1_VRADH.png">
 
 ### sipas
 
 Many holes due to the `sd_vvp threshold`. /CN19
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/sipas_20191002T205000_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sipas_20191002T205000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sipas_20191002T205000_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sipas_20191002T205000_scan_1_VRADH.png">

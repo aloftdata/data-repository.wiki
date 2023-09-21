@@ -5,19 +5,19 @@
 
 ## General comments
 
-pvol are available at BALTRAD, but these do not contain `VRADH` ([not caused by merging](https://github.com/enram/globam-dmp/issues/43)) and therefore **no vp data are generated**. /PD19
+pvol are available at BALTRAD, but these do not contain `VRADH` ([not caused by merging](https://github.com/enram/data-repository/issues/91)) and therefore **no vp data are generated**. /PD19
 
 ## Parameters
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
-param | quality | remarks
+param | quality | remarks
 --- | --- | ---
 DBZH | 1 | 
 TH | 1 | 
 VRADH | 0 | 
 CCORH | 0 | 
-RHOHV | 0 | 
+RHOHV | 0 | 
 PHIDP | 0 | 
 ZDR | 0 | 
 

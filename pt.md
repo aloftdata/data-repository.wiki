@@ -42,8 +42,8 @@ radar | type | radar end date | remarks
 
 ### ptfar
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/ptfar_20190927T224500_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/ptfar_20190927T224500_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/ptfar_20190927T224500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/ptfar_20190927T224500_scan_1_VRADH.png">
 
 ### ptlis
 

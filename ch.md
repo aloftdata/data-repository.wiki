@@ -44,30 +44,30 @@ radar | type | radar end date | remarks
 
 ### chalb
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chalb_20191004T164524_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chalb_20191004T164524_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chalb_20191004T164524_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chalb_20191004T164524_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chalb_20191004T164524_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chalb_20191004T164524_scan_1_VRADH.png">
 
 ### chdol
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chdol_20191004T164524_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chdol_20191004T164524_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chdol_20191004T164524_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chdol_20191004T164524_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chdol_20191004T164524_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chdol_20191004T164524_scan_1_VRADH.png">
 
 ### chlem
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chlem_20191004T164524_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chlem_20191004T164524_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chlem_20191004T164524_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chlem_20191004T164524_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chlem_20191004T164524_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chlem_20191004T164524_scan_1_VRADH.png">
 
 ### chppm
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chppm_20191004T164524_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chppm_20191004T164524_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chppm_20191004T164524_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chppm_20191004T164524_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chppm_20191004T164524_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chppm_20191004T164524_scan_1_VRADH.png">
 
 ### chwei
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chwei_20191004T164524_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chwei_20191004T164524_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/chwei_20191004T164524_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chwei_20191004T164524_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chwei_20191004T164524_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/chwei_20191004T164524_scan_1_VRADH.png">

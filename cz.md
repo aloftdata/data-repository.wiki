@@ -45,12 +45,12 @@ radar | type | radar end date | remarks
 
 ### czbrd
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czbrd_20191007T211500_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czbrd_20191007T211500_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czbrd_20191007T211500_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czbrd_20191007T211500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czbrd_20191007T211500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czbrd_20191007T211500_scan_1_VRADH.png">
 
 ### czska
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czska_20191021T205504_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czska_20191021T205504_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/globam-dmp/images/ppi_plots/czska_20191021T205504_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czska_20191021T205504_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czska_20191021T205504_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/czska_20191021T205504_scan_1_VRADH.png">
