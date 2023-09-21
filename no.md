@@ -7,7 +7,7 @@
 
 Since 2020 vp data is being generated, biological signals present but weak /CN23
 
-pvol are available at BALTRAD, but these do not contain `VRADH` ([unclear why](https://github.com/enram/globam-dmp/issues/42)) and therefore **no vp data are generated**. /PD19
+pvol are available at BALTRAD, but these do not contain `VRADH` ([unclear why](https://github.com/enram/data-repository/issues/90)) and therefore **no vp data are generated**. /PD19
 
 ## Parameters
 

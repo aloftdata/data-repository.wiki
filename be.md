@@ -47,7 +47,7 @@ radar | type | radar end date | remarks
 ### behel
 
 - Managed by VMM, not KMI. /PD20
-- Has DBHZ and TH, but does not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export) because that parameter is [unreliable](https://github.com/enram/globam-dmp/issues/44) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
+- Has DBHZ and TH, but does not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export) because that parameter is [unreliable](https://github.com/enram/data-repository/issues/92) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
 
 ### bejab
 

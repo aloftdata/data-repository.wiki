@@ -16,7 +16,7 @@ singlePol_filtering_peerc: Ok, 100.00
 n: Very variable, between 14 and 96  
 /CN22
 
-- Many radars [have changed codes](https://github.com/enram/globam-dmp/issues/5#issuecomment-528809260). /PD20
+- Many radars [have changed codes](https://github.com/enram/data-repository/issues/79). /PD20
 - Overall good, but many stations have a limited height range available, around 1200 m above ground for many stations (1500-1800 above sea level). /CN19
 
 ## Parameters
@@ -50,7 +50,7 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
 [seang](#seang) | C | active | 
-[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/globam-dmp/issues/5#issuecomment-481250184). /PD20
+[searl](#searl) | C | 2019-05-06 | Stopped when `sebaa` started, but 20km away and [not a replacement](https://github.com/enram/data-repository/issues/79). /PD20
 [sease](#sease) | C | 2017-05-15 | Replaced by `sehem` /PD20
 [seatv](#seatv) | C | active | 
 [sebaa](#sebaa) | C | active | 

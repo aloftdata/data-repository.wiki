@@ -6,7 +6,7 @@
 
 ## General comments
 
-pvol data [contains cleaned data](https://github.com/enram/globam-dmp/issues/36) /BS19
+pvol data [contains cleaned data](https://github.com/enram/data-repository/issues/84) /BS19
 
 ## Parameters
 
