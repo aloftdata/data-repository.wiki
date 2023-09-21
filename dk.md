@@ -14,13 +14,13 @@ BALTRAD 2012-2017 /CN22
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
-param | quality | remarks
+param | quality | remarks
 --- | --- | ---
 DBZH | 1 | 
 TH | 1 | 
 VRADH | 1 | 
 CCORH | 0 | 
-RHOHV | 1 | 
+RHOHV | 1 | 
 PHIDP | 1 | 
 ZDR | 1 | 
 LDR | 1 | Extra parameter for all /PD20

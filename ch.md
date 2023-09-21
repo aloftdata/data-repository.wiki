@@ -12,13 +12,13 @@ pvol data [contains cleaned data](https://github.com/enram/globam-dmp/issues/36)
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
-param | quality | remarks
+param | quality | remarks
 --- | --- | ---
 DBZH | 1 | 
 TH | 1 | 
 VRADH | 1 | 
 CCORH | 0 | 
-RHOHV | 0 | 
+RHOHV | 0 | 
 PHIDP | 0 | 
 ZDR | 0 | 
 

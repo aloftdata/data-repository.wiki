@@ -10,13 +10,13 @@ Clean VP with reliable bird density. No rain contamination using the 2m/s `sd_vp
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
-param | quality | remarks
+param | quality | remarks
 --- | --- | ---
 DBZH | 1 | 
 TH | 1 | 
 VRADH | 1 | 
 CCORH | 0 | 
-RHOHV | 0 | 
+RHOHV | 0 | 
 PHIDP | 0 | 
 ZDR | 0 | 
 

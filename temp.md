@@ -19,13 +19,13 @@
 
 0: not available, 1: available, 2: poor quality, 3: good quality
 
-param | quality | remarks
+param | quality | remarks
 --- | --- | ---
 DBZH | ? | 
 TH | ? | 
 VRADH | ? | 
 CCORH | ? | 
-RHOHV | ? | 
+RHOHV | ? | 
 PHIDP | ? | 
 ZDR | ? | 
 

@@ -33,10 +33,10 @@ scan.number | how.highprf | how.lowprf | where.elangle | where.nbins | where.nra
 
 radar | type | radar end date | remarks
 :--- | :--- | :--- | :---
-[ptfar](#ptfar) | C | active | 
-[ptlis](#ptlis) | C | active | in Flyway 2016 as `ptliz` /PD20
-[ptprt](#ptprt) | C | active | 
-[ptpst](#ptpst) | C | inactive | Not in BALTRAD, listed by OPERA as inactive /PD20
+[ptfar](#ptfar) | C | active | 
+[ptlis](#ptlis) | C | active | in Flyway 2016 as `ptliz` /PD20
+[ptprt](#ptprt) | C | active | 
+[ptpst](#ptpst) | C | inactive | Not in BALTRAD, listed by OPERA as inactive /PD20
 
 ## Radar details
 
