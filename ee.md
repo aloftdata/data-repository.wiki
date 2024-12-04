@@ -50,13 +50,13 @@ radar | type | radar end date | remarks
 
 ### eehar
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eehar_20191005T214500_scan_1_VRADH.png">
 
 ### eesyr
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/eesyr_20191004T221500_scan_1_VRADH.png">
 

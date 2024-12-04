@@ -49,24 +49,24 @@ radar | type | radar end date | remarks
 
 ### skjav
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skjav_20191010T124503_scan_1_VRADH.png">
 
 ### skkoj
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkoj_20190930T065504_scan_1_VRADH.png">
 
 ### skkub
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/skkub_20191010T025002_scan_1_VRADH.png">
 
 ### sklaz
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/sklaz_20191009T114004_scan_1_VRADH.png">

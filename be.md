@@ -47,22 +47,22 @@ radar | type | radar end date | remarks
 ### behel
 
 - Managed by VMM, not KMI. /PD20
-- Has DBHZ and TH, but does not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export) because that parameter is [unreliable](https://github.com/enram/data-repository/issues/92) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
+- Has DBHZ and TH, but does not submit VRADH to BALTRAD (and therefore not included in BALTRAD 2019 export) because that parameter is [unreliable](https://github.com/aloftdata/data-repository/issues/92) due to the low Nyquist velocity of this radar. Could be asked to submit this anyway, but would only work for nights without rain. /PD20
 
 ### bejab
 
 Some gaps due to sd_vvp threshold. /CN19
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/bejab_20191023T023000_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/bejab_20191023T023000_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/bejab_20191023T023000_scan_1_VRADH.png">
 
 ### bewid
 
 - Ground clutter and overall somewhat messy. /CN19
 - Has hardware problems since 2020-04-03 and decided to stop submitting to third parties (including BALTRAD) until fixed. Should be automatically submit again at later point. /PD20
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/bewid_20191002T225016_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/bewid_20191002T225016_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/bewid_20191002T225016_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/bewid_20191002T225016_scan_1_VRADH.png">
 
 ### bezav
 

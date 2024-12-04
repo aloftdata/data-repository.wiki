@@ -53,12 +53,12 @@ radar | type | radar end date | remarks
 
 ### nldbl
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nldhl_20191020T195004_scan_1_VRADH.png">
 
 ### nlhrw
 
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_DBZH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_TH.png">
-<img width=230 src="https://raw.githubusercontent.com/wiki/enram/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_VRADH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_DBZH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_TH.png">
+<img width=230 src="https://raw.githubusercontent.com/wiki/aloftdata/data-repository/images/ppi_plots/nlhrw_20191022T193504_scan_1_VRADH.png">

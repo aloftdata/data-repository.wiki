@@ -5,7 +5,7 @@
 
 ## General comments
 
-pvol are available at BALTRAD, but these do not contain `VRADH` ([not caused by merging](https://github.com/enram/data-repository/issues/91)) and therefore **no vp data are generated**. /PD19
+pvol are available at BALTRAD, but these do not contain `VRADH` ([not caused by merging](https://github.com/aloftdata/data-repository/issues/91)) and therefore **no vp data are generated**. /PD19
 
 ## Parameters
 
